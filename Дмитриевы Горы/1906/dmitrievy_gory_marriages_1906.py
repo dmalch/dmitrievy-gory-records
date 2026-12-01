@@ -1,5 +1,5 @@
-from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marriage_records, page,
-                          person)
+from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month, marriage_records,
+                          page, person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_SON
 
 # Метрическая книга Покровской церкви с. Димитриевы Горы за 1906 г.,
@@ -13,7 +13,7 @@ from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, 
 # для них не заводятся: правило прохода требует Кекева участником, а не
 # свидетелем.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Proofread by the owner on the review page (server), 01.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -21,7 +21,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_marriages_1906 = marriage_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1906,
-    *page("313об", reviewed=False,
+    *page("313об",
           *marriage_month(Month.APRIL,
                           # ЭТОТ БРАК ЗАКРЫВАЕТ ОДИН ИЗ СТАРЫХ ВОПРОСОВ КОРПУСА. В 1911 г. (л. 5об д.199)
                           # Александра крестит пара «**Иоаннъ Филипповъ** Кекевъ и Марѳа Матвѣева» —
@@ -34,16 +34,17 @@ dmitrievy_gory_marriages_1906 = marriage_records(
                           # — **Иван Дмитриевич**, сын Дмитрия Максимовича (двор 5, в переписи 1897 г. ему 11
                           # лет — сходится с 22 в 1906 г.), а восприемниками у него стояли родные брат и
                           # сестра. Деда Филиппа в роду нет. ⚠ Возраст невесты писец не проставил — графа
-                          # пуста. Фамилию её он выводит «Мерошкина» через «е»; в селе род пишется «Мирошкинъ»
+                          # пуста. Фамилию её владелец при вычитке 01.12.2026 прочёл «Мирошкина» (прежде читалось
+                          # «Мерошкина» через «е»)
                           marriage(5, 9,
-                                   groom=person("Иоанн", "Димитриев", last_name_orig="Кекев", status=PEASANT_SON),
+                                   groom=person("Іоаннъ", "Дмитріевъ", last_name_orig="Кекевъ", status=PEASANT_SON),
                                    groom_marriage_num=1, groom_age=22,
-                                   bride=person("Марфа", "Матфиева", last_name_orig="Мерошкина", status=PEASANT_MAIDEN),
+                                   bride=person("Марфа", "Матѳіева", last_name_orig="Мирошкина", status=PEASANT_MAIDEN),
                                    bride_marriage_num=1,
-                                   witness1=person("Стефан", "Иоаннов", last_name_orig="Шиков"),
-                                   witness2=person("Василий", "Михайлов", last_name_orig="Кочетков"),
-                                   witness3=person("Иаков", "Меркуриев", last_name_orig="Городничев"),
-                                   witness4=person("Димитрий", "Спиридонов", last_name_orig="Малынин")),
+                                   witness1=person("Стефанъ", "Іоанновъ", last_name_orig="Шиковъ", side=Side.GROOM),
+                                   witness2=person("Василій", "Михайловъ", last_name_orig="Кочетковъ", side=Side.GROOM),
+                                   witness3=person("Іаковъ", "Меркуріевъ", last_name_orig="Городничинъ", side=Side.BRIDE),
+                                   witness4=person("Дмитрій", "Спиридоновъ", last_name_orig="Махнявъ", side=Side.BRIDE)),
                           ),
           ),
     defaults=DEFAULTS,

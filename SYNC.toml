@@ -1,13 +1,15 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "a8e9dfba1765b822869fc01ddbaf5e448d55a311"
-made_at = "2026-11-27T13:06:49+00:00"
-verso_tag = "v0.1.53"
-verso_commit = "452cd166f2a1a26f0882b73a9bf203310d5b66fe"
+source_commit = "f5b78246d53b61584e4a38799838faa12d3939fb"
+made_at = "2026-12-01T17:00:13+00:00"
+verso_tag = "v0.1.60"
+verso_commit = "a7b7f534133449ae97b5025ae94ebcf0a7ebc07e"
 dsl_files = 252
 files = [
   ".github/workflows/ci.yml",
   ".gitignore",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
   "LICENSE",
   "Makefile",
   "README.md",
@@ -275,6 +277,15 @@ files = [
   "Дмитриевы Горы/1945/dmitrievy_gory_external_sources_1945.py",
   "Дмитриевы Горы/1967/dmitrievy_gory_external_sources_1967.py",
   "Дмитриевы Горы/1985/dmitrievy_gory_external_sources_1985.py",
+  "Дмитриевы Горы/docs/README.md",
+  "Дмитриевы Горы/docs/archives.md",
+  "Дмитриевы Горы/docs/glossary.md",
+  "Дмитриевы Горы/docs/history.md",
+  "Дмитриевы Горы/docs/landowners.md",
+  "Дмитриевы Горы/docs/literature.md",
+  "Дмитриевы Горы/docs/naming.md",
+  "Дмитриевы Горы/docs/places.md",
+  "Дмитриевы Горы/docs/timeline.md",
   "Дмитриевы Горы/unreviewed_on_geni.tsv",
   "Дмитриевы Горы/village.toml",
 ]

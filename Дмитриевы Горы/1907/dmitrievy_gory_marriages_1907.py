@@ -1,5 +1,5 @@
-from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marriage_records, page,
-                          person)
+from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month, marriage_records,
+                          page, person)
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MALE, PEASANT_SON,
                                    SOLDIER)
 
@@ -11,7 +11,7 @@ from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MAL
 # («Итого въ Октябрѣ совершено браковъ семнадцать» — л. 368об, семнадцатое
 # 7 октября). И у всех шестнадцати одни и те же четверо поручителей — Евфимий
 # Васильев Горячев и Иоанн Лавров Лужин по женихе, запасный солдат Максим
-# Кириллин Залетнин и Стефан Тимофеев Скрулетов по невесте.
+# Кириллин Залетин и Стефан Тимофеев Скрулетов по невесте.
 #
 # Кекевы в одном браке из двадцати восьми — жених; Земсковых нет. Кроме того,
 # **Димитрий Максимов Кекев** (двор 5, «запасный солдатъ») стоит поручителем по
@@ -20,7 +20,7 @@ from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MAL
 # уезда Нижегородской губ., где перепись 1897 г. застала её целиком. Запись не
 # заводится: правило прохода — Кекев участник, а не свидетель.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Proofread by the owner on the review page (server), 01.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -28,7 +28,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_marriages_1907 = marriage_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1907,
-    *page("366об", reviewed=False,
+    *page("366об",
           *marriage_month(Month.OCTOBER,
                           # ВЕНЧАНИЕ Григория Алексиева — третьего из братьев Алексиевых двора 3 переписи 1897
                           # г. (там ему 9 лет, здесь 19 и 11 месяцев, то есть род. ок. ноября 1887 г. —
@@ -42,14 +42,14 @@ dmitrievy_gory_marriages_1907 = marriage_records(
                           # даёт запись: её ДЕВИЧЬЯ фамилия — **Горячева**, а поручителем по жениху стоит
                           # Евфимий Васильев Горячев, то есть, по-видимому, её родня
                           marriage(18, 3,
-                                   groom=person("Григорий", "Алексиев", last_name_orig="Кекев", status=PEASANT_SON),
+                                   groom=person("Григорій", "Алексіевъ", last_name_orig="Кекевъ", status=PEASANT_SON),
                                    groom_marriage_num=1, groom_age="19 лет 11 мес",
-                                   bride=person("Анисия", "Дамианова", last_name_orig="Горячева", status=PEASANT_DAUGHTER),
+                                   bride=person("Анисія", "Даміанова", last_name_orig="Горячева", status=PEASANT_DAUGHTER),
                                    bride_marriage_num=1, bride_age=19,
-                                   witness1=person("Евфимий", "Васильев", last_name_orig="Горячев"),
-                                   witness2=person("Иоанн", "Лавров", last_name_orig="Лужин"),
-                                   witness3=person("Максим", "Кириллин", last_name_orig="Залетнин", status=SOLDIER, comment="запасный солдат"),
-                                   witness4=person("Стефан", "Тимофеев", last_name_orig="Скрулетов")),
+                                   witness1=person("Евфимій", "Васильевъ", last_name_orig="Горячевъ", side=Side.GROOM),
+                                   witness2=person("Іоаннъ", "Лавровъ", last_name_orig="Лужинъ", side=Side.GROOM),
+                                   witness3=person("Максимъ", "Кириллинъ", last_name_orig="Залетинъ", status=SOLDIER, side=Side.BRIDE, comment="запасный солдат"),
+                                   witness4=person("Стефанъ", "Тимофеевъ", last_name_orig="Скрулетовъ", side=Side.BRIDE)),
                           ),
           ),
     defaults=DEFAULTS,

@@ -1,4 +1,4 @@
-from corpus.statuses import (SHEPELEV_PEASANT, SHEPELEV_PEASANT_DAUGHTER_GIRL,
+from corpus.statuses import (SHEPELEV_PEASANT, SHEPELEV_PEASANT_DAUGHTER_GIRL, SHEPELEV_PEASANT_GIRL,
                              SHEPELEV_PEASANT_FEMALE, SHEPELEV_PEASANT_LEGAL_WIFE,
                              SHEPELEV_PEASANT_SON, SHEPELEV_PEASANT_SPOUSE)
 from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, birth_records, page,
@@ -64,6 +64,21 @@ dmitrievy_gory_births_1836 = birth_records(
                              mother=person("Наталья", "Іонина", status=SOLDIER_WIFE),
                              god_parent1=person("Гаврило", "Гавриловъ"),
                              god_parent2=person("Настасья", "Васильева", status=SHEPELEV_PEASANT_SPOUSE)),
+                       ),
+          ),
+    *page("309об",
+          *birth_month(Month.APRIL,
+                       # 🔗 **КРЕЩЕНИЕ ЕГОРА, КОТОРОГО ХОРОНЯТ В ДЕКАБРЕ.** «Семнадцатаго числа, села
+                       # Димитріевыхъ горъ вотчины Г.Г. Шепелевыхъ у крестьянина **Варсонофья Ѳомина** и
+                       # законныя жены его **Анны Семеновой** родился сынъ **Егоръ**». Его погребение — ч. 3
+                       # № 40 м, л. 321об, 20 декабря: «осми мѣсяцевъ» (род. 17 апр. ⇒ 8 мѣс. 3 дня), отец
+                       # тот же. Вычитано владельцем 01.12.2026 (восприемница — «Ѳедосья»)
+                       birth(17, Gender.MALE, 17, 19,
+                             child=person("Егоръ"),
+                             father=person("Варсонофій", "Ѳоминъ", status=SHEPELEV_PEASANT),
+                             mother=person("Анна", "Семенова"),
+                             god_parent1=person("Григорей", "Петровъ"),
+                             god_parent2=person("Ѳедосья", "Семенова", status=SHEPELEV_PEASANT_GIRL)),
                        ),
           ),
     *page("310",

@@ -178,7 +178,7 @@ dmitrievy_gory_deaths_1909 = death_records(
           *death_month(Month.NOVEMBER,
                        # Евдокия — дочь Алексия Николаевича Прошина и Наталии Евфимиевны Кекевой, род. 4.02.1905 (1905 ч. 1, № ж14)
                        death(55, Gender.FEMALE, 22, 24,
-                             deceased=person("Евдокія"), age="4 г 9 мес", comment="в подлиннике «4¾»",
+                             deceased=person("Евдокія"), age="4¾",
                              relatives=[relative(person("Алексій", "Николаевъ", last_name_orig="Прошинъ"), Relationship.FATHER)]),
                        # Алексей — сын Иоанна Евфимиевича Юкачева и Матроны Романовны Кекевой, род. 16.03.1909 (ч. 1, № м19)
                        death(46, Gender.MALE, 24, 26,

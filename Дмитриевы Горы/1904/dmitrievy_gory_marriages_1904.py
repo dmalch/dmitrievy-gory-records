@@ -1,7 +1,7 @@
-from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marriage_records, page,
-                          person)
+from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month, marriage_records,
+                          page, person)
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MALE, PEASANT_SON,
-                                   PEASANT_WIDOW)
+                                   PEASANT_WIDOW, SOLDIER)
 
 # Метрическая книга Покровской церкви с. Димитриевы Горы за 1904 г.,
 # часть вторая «О бракосочетавшихся». ГАВО ф.590 оп.12 д.**198**,
@@ -14,11 +14,8 @@ from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MAL
 # **Петра Алексиевича** (двор 3, до сих пор без единой записи) и вдову
 # **Наталию Евфимиеву**.
 #
-# ⚠ **Поручители в этом году НЕ расписаны по строкам.** Столбец прочитан, но
-# соответствие строк recto записям verso не выверено, поэтому свидетели в
-# записи не заводятся — лучше пусто, чем неверно.
-#
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Поручители заведены по вычитке владельца на сервере (27.11.2026) — у №№ 6, 12 и 13,
+# по окнам scans.toml, строка recto к записи verso. Все четыре записи вычитаны.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -26,7 +23,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_marriages_1904 = marriage_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1904,
-    *page("237об", reviewed=False,
+    *page("237об",
           *marriage_month(Month.APRIL,
                           # НОВОЕ лицо — **Наталия Евфимиева Кекева**, крестьянская вдова 35 лет (род. ок.
                           # 1869 г.), выходящая вторым браком. «Кекева» у вдовы — по покойному мужу. ✅
@@ -39,13 +36,13 @@ dmitrievy_gory_marriages_1904 = marriage_records(
                           # открытому вопросу 1907 года: «крестьянина Алексія Николаева дочь Анна», умершая 20
                           # августа 1907 г. без фамилии (л. 376об), может быть дочерью любого из двоих
                           marriage(6, 12,
-                                   groom=person("Алексий", "Николаев", last_name_orig="Прошин", status="вдовый крестьянин"),
+                                   groom=person("Алексій", "Николаевъ", last_name_orig="Прошинъ", comment="вдовый крестьянин"),
                                    groom_marriage_num=2, groom_age=42,
-                                   bride=person("Наталия", "Евфимиева", last_name_orig="Кекева", status=PEASANT_WIDOW),
-                                   bride_marriage_num=2, bride_age=35),
+                                   bride=person("Наталія", "Евфиміева", last_name_orig="Кекева", status=PEASANT_WIDOW),
+                                   bride_marriage_num=2, bride_age=35, witness1=person("Максимъ", "Архиповъ", last_name_orig="Ипаткинъ", side=Side.GROOM), witness2=person("Прокопій", "Тимофѣевъ", last_name_orig="Гуленкинъ", side=Side.GROOM), witness3=person("Николай", "Максимовъ", last_name_orig="Мирошкинъ", side=Side.BRIDE), witness4=person("Іоаннъ", "Емеліановъ", last_name_orig="Будановъ", status=SOLDIER, side=Side.BRIDE, comment="запасной трубач")),
                           ),
           ),
-    *page("239об", reviewed=False,
+    *page("239об",
           *marriage_month(Month.OCTOBER,
                           # ПЕРВЫЙ БРАК Алексия Николаевича, и он замыкает цепочку, которую проход собирал три
                           # года: венчание 3 октября 1904 г. → дочь Анна 5 ноября 1905 г. при жене **Матроне
@@ -55,10 +52,14 @@ dmitrievy_gory_marriages_1904 = marriage_records(
                           # 1908 г. ему записано 23, что сходится с точностью до полугода. ⚠ Графа лет невесты
                           # не заполнена
                           marriage(12, 3,
-                                   groom=person("Алексий", "Николаев", last_name_orig="Кекев", status=PEASANT_SON),
+                                   groom=person("Алексій", "Николаевъ", last_name_orig="Кекевъ", status=PEASANT_SON),
                                    groom_marriage_num=1, groom_age="18 лет 7 мес",
                                    bride=person("Матрона", "Симеонова", status=PEASANT_DAUGHTER),
-                                   bride_marriage_num=1),
+                                   bride_marriage_num=1,
+                                   witness1=person("Андрей", "Филипповъ", last_name_orig="Ромашинъ", side=Side.GROOM),
+                                   witness2=person("Алексій", "Григоріевъ", last_name_orig="Маруговъ?", side=Side.GROOM, comment="чтение фамилии неуверенное"),
+                                   witness3=person("Михаилъ", "Филипповъ", last_name_orig="Гавриловъ", side=Side.BRIDE),
+                                   witness4=person("Евфимій", "Алексіевъ", last_name_orig="Залетинъ", side=Side.BRIDE)),
                           # ПЕРВАЯ И ЕДИНСТВЕННАЯ запись **Петра Алексиевича** (двор 3 переписи 1897 г., 11
                           # лет): до сих пор он существовал в корпусе только строкой переписи. Здесь ему 19, и
                           # он женится на **Екатерине Михайловой Елискиной**. ⚠ Это, по-видимому, и есть
@@ -68,13 +69,13 @@ dmitrievy_gory_marriages_1904 = marriage_records(
                           # «крестьянская дѣвица Екатерина Михайлова Кекева» 1909 года (л. 192) тогда ДРУГАЯ
                           # женщина, урождённая Кекева. Прямо этого ни одна запись не говорит
                           marriage(13, 3,
-                                   groom=person("Петр", "Алексиев", last_name_orig="Кекев", status=PEASANT_SON),
+                                   groom=person("Петръ", "Алексевъ", last_name_orig="Кекевъ", status=PEASANT_SON),
                                    groom_marriage_num=1, groom_age=19,
                                    bride=person("Екатерина", "Михайлова", last_name_orig="Елискина", status=PEASANT_DAUGHTER),
-                                   bride_marriage_num=1, bride_age=18),
+                                   bride_marriage_num=1, bride_age=18, witness1=person("Прокопій", "Тимофѣевъ", last_name_orig="Гуленкинъ", side=Side.GROOM), witness2=person("Максимъ", "Архиповъ", last_name_orig="Ипаткинъ", side=Side.GROOM), witness3=person("Михаилъ", "Филипповъ", last_name_orig="Гавриловъ", side=Side.BRIDE), witness4=person("Андрей", "Филиповъ", last_name_orig="Ромашинъ", side=Side.BRIDE)),
                           ),
           ),
-    *page("241об", reviewed=False,
+    *page("241об",
           *marriage_month(Month.OCTOBER,
                           # **ИГНАТИЙ ФЕОДОРОВИЧ САМ**, а не только отчеством своих детей. Корпус знал его по
                           # отчеству Феодора и Андрея Игнатиевичей и Анны Игнатиевны и по одному
@@ -82,11 +83,12 @@ dmitrievy_gory_marriages_1904 = marriage_records(
                           # родился около 1859 г., — и это первая дата в его жизни. Через него получает
                           # возраст и его отец **Феодор**, по отчеству общий с Николаем, Михаилом и Андреем
                           # Феодоровичами: если все четверо братья, Феодор родился в 1830-х. Невеста —
-                          # крестьянская вдова Неонила Евдокимова Кучкина, 43 лет, тоже вторым браком
+                          # крестьянская вдова Неонила Евфимиева Кучкина, 43 лет, тоже вторым браком (отчество —
+                          # по вычитке 27.11.2026, было «Евдокимова»)
                           marriage(22, 27,
-                                   groom=person("Игнатий", "Феодоров", last_name_orig="Кекев"),
+                                   groom=person("Игнатій", "Ѳеодоровъ", last_name_orig="Кекевъ"),
                                    groom_marriage_num=2, groom_age=45,
-                                   bride=person("Неонила", "Евдокимова", last_name_orig="Кучкина", status=PEASANT_WIDOW),
+                                   bride=person("Неонила", "Евфиміева", last_name_orig="Кучкина", status=PEASANT_WIDOW),
                                    bride_marriage_num=2, bride_age=43),
                           ),
           ),

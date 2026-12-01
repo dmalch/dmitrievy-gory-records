@@ -88,7 +88,7 @@ dmitrievy_gory_deaths_1911 = death_records(
                        # Василий — сын Максима Михайловича Мирошкина и Наталии Симеоновны Кикевой, род. 17.03.1911 (двойня;
                        # ч. 1, № м21)
                        death(None, Gender.MALE, 29, 31,
-                             deceased=person("Василій"), age="4 мес 15 дн", comment="в подлиннике «4½ мѣсяца»; номер записи не виден",
+                             deceased=person("Василій"), age="4½ мес", comment="номер записи не виден",
                              relatives=[relative(person("Максимъ", "Михайловъ", last_name_orig="Мирошкинъ"), Relationship.FATHER)]),
                        ),
           ),

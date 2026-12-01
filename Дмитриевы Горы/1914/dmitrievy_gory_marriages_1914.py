@@ -34,14 +34,14 @@ dmitrievy_gory_marriages_1914 = marriage_records(
                                            "этого года и в браке № 2 1916 г."),
                           marriage(13, 5,
                                    groom=person("Михаил", "Феодоров", last_name_orig="Орехов", status=PEASANT_SON),
-                                   groom_marriage_num=1, groom_age="17 лет 6 мес",
+                                   groom_marriage_num=1, groom_age="17½",
                                    bride=person("Надежда", "Евфимиева", last_name_orig="Кекева", status=PEASANT_DAUGHTER),
                                    bride_marriage_num=1, bride_age=19,
                                    witness1=person("Димитрий", "Спиридонов", last_name_orig="Махнев"),
                                    witness2=person("Иоанн", "Михайлов", last_name_orig="Кекев"),
                                    witness3=person("Михаил", "Васильев", last_name_orig="Кондрушин"),
                                    witness4=person("Стефан", "Иоаннов", last_name_orig="Никитаев"),
-                                   comment="в источнике возраст жениха — «17½». Невеста семью неделями раньше была "
+                                   comment="Невеста семью неделями раньше была "
                                            "восприемницей при рождении № м53 (л. 137об), где её имя написано "
                                            "неразборчиво и читается по этой записи"),
                           ),

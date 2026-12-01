@@ -24,14 +24,14 @@ dmitrievy_gory_marriages_1913 = marriage_records(
           *marriage_month(Month.JUNE,
                           marriage(8, 3,
                                    groom=person("Павел", "Тимофеев", last_name_orig="Полтонин", status=PEASANT_SON),
-                                   groom_marriage_num=1, groom_age="17 лет 6 мес",
+                                   groom_marriage_num=1, groom_age="17½",
                                    bride=person("Анастасия", "Феодорова", last_name_orig="Кекева", status=PEASANT_DAUGHTER),
                                    bride_marriage_num=1, bride_age=19,
                                    witness1=person("Максим", "Тимофеев", last_name_orig="Полтонин", side=Side.GROOM),
                                    witness2=person("Николай", "Евсигниев", last_name_orig="Полтонин", side=Side.GROOM),
                                    witness3=person("Иоанн", last_name_orig="Кекев", side=Side.BRIDE),
                                    witness4=person("Димитрий", "Максимов", last_name_orig="Кекев", side=Side.BRIDE),
-                                   comment="в источнике возраст жениха — «17½». Оба поручителя по невесте — Кекевы; "
+                                   comment="Оба поручителя по невесте — Кекевы; "
                                            "у первого отчество не записано. Фамилия жениха и первых двух поручителей "
                                            "читается неуверенно, принята по «Аннѣ Абрамовой Полтониной» записи о "
                                            "смерти № ж9 (л. 115об)"),

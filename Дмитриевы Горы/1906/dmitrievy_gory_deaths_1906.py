@@ -18,7 +18,7 @@ from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, SOLDIER
 # у Кекевых троих: двух дочерей Михаила Феодорова (записи ниже) и дочь Евфимия
 # Иоаннова, а в январе — сына Феодора Иоаннова.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Proofread by the owner on the review page (server), 01.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -26,11 +26,11 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_deaths_1906 = death_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1906,
-    *page("327об", reviewed=False,
+    *page("327об",
           *death_month(Month.OCTOBER,
                        death(28, Gender.FEMALE, 18, 20,
                              deceased=person("Матрона"), age="8 мес",
-                             relatives=[relative(person("Михаил", "Феодоров", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
+                             relatives=[relative(person("Михаилъ", "Ѳеодоровъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
                              cause_of_death=SCARLATINA,
                              comment="это девочка, рождённая 20 февраля того же года (запись о рождении № ж11, "
                                      "л. 293об): оба конца жизни в одной книге, и возраст сходится день в день. "
@@ -41,12 +41,12 @@ dmitrievy_gory_deaths_1906 = death_records(
                        # жены (Мария Саввина) ⚠ **Первенство снято 05.09.2026**: Михаил Федорович Кекев назван
                        # раньше — рождение 1893 № 10, 1893-04-08.
                        death(30, Gender.FEMALE, 22, 25,
-                             deceased=person("Евдокия"), age="2 г 9 мес",
-                             relatives=[relative(person("Михаил", "Феодоров", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
+                             deceased=person("Евдокія"), age="2¾",
+                             relatives=[relative(person("Михаилъ", "Ѳеодоровъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
                              cause_of_death=SCARLATINA),
                        ),
           ),
-    *page("331об", reviewed=False,
+    *page("331об",
           *death_month(Month.DECEMBER,
                        # ЭТО девочка, рождённая **21 марта 1905 г.** (запись о рождении № ж26, л. 254об 1905
                        # г.); «два года» источника округлены — ей был год и восемь месяцев. Имя пары
@@ -55,13 +55,13 @@ dmitrievy_gory_deaths_1906 = death_records(
                        # умершая полутора лет (л. 334об 1907 г., л. 414об 1908 г.). Трое подряд, и только
                        # третья выжила
                        death(49, Gender.FEMALE, 5, 7,
-                             deceased=person("Мария"), age=2,
-                             relatives=[relative(person("Евфимий", "Иоаннов", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
+                             deceased=person("Марія"), age=2,
+                             relatives=[relative(person("Евфимій", "Іоанновъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
                              cause_of_death=SCARLATINA),
                        ),
           ),
-    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых и Кузиных, найденные по имени мужа. reviewed=False.
-    *page("324об", reviewed=False,
+    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых и Кузиных, найденные по имени мужа. Вычитаны 01.12.2026.
+    *page("324об",
           *death_month(Month.JULY,
                        # Мария — дочь Григория Петровича Рыбкина и Дарьи Романовны Кекевой, род. 7.07.1906 (ч. 1, № ж31)
                        death(13, Gender.FEMALE, 26, 28,
@@ -69,12 +69,13 @@ dmitrievy_gory_deaths_1906 = death_records(
                              relatives=[relative(person("Григорій", "Петровъ", last_name_orig="Рыбкинъ"), Relationship.FATHER)]),
                        ),
           ),
-    *page("326об", reviewed=False,
+    *page("326об",
           *death_month(Month.SEPTEMBER,
                        # Андрей — сын Максима Архипповича Ипаткина и Феодосии Павловны Кузиной, род. 10.08.1902 (1902 ч. 1, № м45)
                        death(36, Gender.MALE, 26, 28,
                              deceased=person("Андрей"), age=4,
-                             relatives=[relative(person("Максимъ", "Архипповъ", last_name_orig="Ипаткинъ"), Relationship.FATHER)]),
+                             relatives=[relative(person("Максимъ", "Архиповъ", last_name_orig="Ипаткинъ"), Relationship.FATHER)],
+                             cause_of_death=SCARLATINA),
                        ),
           ),
     defaults=DEFAULTS,

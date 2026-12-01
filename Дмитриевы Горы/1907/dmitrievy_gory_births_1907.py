@@ -1,8 +1,8 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, birth_records, page,
                           person)
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_SON,
-                                   PEASANT_SPOUSE, PEASANT_WIDOW, PEASANT_ZHONKA, SOLDIER,
-                                   SOLDIER_SON, SOLDIER_WIFE, SOLDIER_ZHONKA)
+                                   PEASANT_WIDOW, PEASANT_WIFE, PEASANT_ZHONKA, SOLDIER,
+                                   SOLDIER_LEGAL_WIFE, SOLDIER_SON, SOLDIER_WIFE, SOLDIER_ZHONKA)
 
 # Метрическая книга Покровской церкви с. Димитриевы Горы за 1907 г.,
 # часть первая «О родившихся». ГАВО ф.590 оп.12 д.**198**, лл. 334–362
@@ -37,7 +37,7 @@ from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE,
 # (л. 361об, №№ м70–м74 и ж84) в деле отсутствуют: следующий лист — вставка
 # л. 362, а за ней уже титул части второй.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Proofread by the owner on the review page (server), 01.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE, status_mother=PEASANT_FEMALE)
@@ -45,7 +45,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_births_1907 = birth_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1907,
-    *page("334об", reviewed=False,
+    *page("334об",
           *birth_month(Month.JANUARY,
                        # ЭТО та дочь, о которой корпус узнал с другого конца: «запаснаго солдата Евфимія
                        # Іоаннова Кекева дочь Анна», полутора лет, похоронена 30 сентября 1908 г. от коклюша
@@ -54,13 +54,13 @@ dmitrievy_gory_births_1907 = birth_records(
                        # Васильева отодвинулась с 1908 на 1907 год
                        birth(2, Gender.FEMALE, 16, 18,
                              child=person("Анна"),
-                             father=person("Евфимий", "Иоаннов", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"),
-                             mother=person("Мария", "Васильева"),
-                             god_parent1=person("Гавриил", "Матфеев", last_name_orig="Мирошкин", status=SOLDIER_SON),
+                             father=person("Евфимій", "Іоанновъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"),
+                             mother=person("Марія", "Василіева", status=SOLDIER_LEGAL_WIFE),
+                             god_parent1=person("Гавріилъ", "Матѳіевъ", last_name_orig="Мирошкинъ", status=SOLDIER_SON),
                              god_parent2=person("Стефанида", "Данилина", last_name_orig="Кандрушина", status=SOLDIER_WIFE)),
                        ),
           ),
-    *page("337об", reviewed=False,
+    *page("337об",
           *birth_month(Month.FEBRUARY,
                        # Была самой ранней записью пары, пока разбор 1901 года не отодвинул её ещё на шесть
                        # лет: 26 ноября 1901 г. Георгий Иоаннов крестит сына Николая (№ м54, л. 143об). ⚠ Жена
@@ -71,14 +71,14 @@ dmitrievy_gory_births_1907 = birth_records(
                        # жива ли эта Евдокия, ни один прочитанный год не говорит ⚠ **Первенство снято
                        # 05.09.2026**: Георгий Иванович Кекев назван раньше — брак 1897 № 13, 1897-10-03.
                        birth(10, Gender.FEMALE, 15, 17,
-                             child=person("Евдокия"),
-                             father=person("Георгий", "Иоаннов", last_name_orig="Кекев"),
-                             mother=person("Анна", "Иоаннова"),
-                             god_parent1=person("Иоанн", "Спиридонов", last_name_orig="Цезгин"),
-                             god_parent2=person("Феодосия", "Иоаннова", last_name_orig="Пупкова", status=PEASANT_ZHONKA)),
+                             child=person("Евдокія"),
+                             father=person("Георгій", "Іоанновъ", last_name_orig="Кекевъ"),
+                             mother=person("Анна", "Іоаннова", status=PEASANT_WIFE),
+                             god_parent1=person("Іоаннъ", "Спиридоновъ", last_name_orig="Цецинъ"),
+                             god_parent2=person("Ѳеодосія", "Іоаннова", last_name_orig="Пупкова", status=PEASANT_ZHONKA)),
                        ),
           ),
-    *page("344об", reviewed=False,
+    *page("344об",
           *birth_month(Month.JUNE,
                        # САМАЯ РАННЯЯ запись пары: Сергий Алексиев (двор 3 переписи 1897 г., 18 лет) и
                        # Екатерина Алексиева были известны с 1910 г. (л. 160об д.198). ⚠ ДЕНЬ РОЖДЕНИЯ В
@@ -91,14 +91,14 @@ dmitrievy_gory_births_1907 = birth_records(
                        # разные женщины ⚠ **Первенство снято 05.09.2026**: Сергий Алексеевич Кекев назван
                        # раньше — рождение 1895 № 38, 1895-08-16.
                        birth(29, Gender.MALE, None, 18,
-                             child=person("Иоанн"),
-                             father=person("Сергий", "Алексиев", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"),
-                             mother=person("Екатерина", "Алексиева"),
-                             god_parent1=person("Иаков", "Сильвестров", status=PEASANT_SON),
+                             child=person("Іоаннъ"),
+                             father=person("Сергій", "Алексіевъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"),
+                             mother=person("Екатерина", "Алексіева"),
+                             god_parent1=person("Іаковъ", "Селиверстровъ", status=PEASANT_SON),
                              god_parent2=person("Екатерина", "Михайлова", last_name_orig="Кикева", status=SOLDIER_ZHONKA)),
                        ),
           ),
-    *page("354об", reviewed=False,
+    *page("354об",
           *birth_month(Month.OCTOBER,
                        # ⚠ РАЗНОЧТЕНИЕ ИМЕНИ ЖЕНЫ НЕ РЕШЕНО, и эта запись — не развязка, а один голос из
                        # четырёх. Перепись 1897 г. зовёт жену Ивана Михайловича **Настасьей Егоровой**,
@@ -108,7 +108,7 @@ dmitrievy_gory_births_1907 = birth_records(
                        # **«Настасія Георгіева»**, как и перепись, — но большинство метрик против.
                        # Восприемники — люди со стороны: Иоанн Иоаннов Ковязин, крестьянин **Вятской губ.
                        # Орловского уезда с. Истобенского** (он же крестит у Космы Романова в 1912 г., л. 45об
-                       # д.199), и **учительница церковно-приходской школы** Ольга Никитина Сугробова. Ни
+                       # д.199), и **учительница церковно-приходской школы** Ольга Никитина Суглобова. Ни
                        # одного родственника в записи нет
                        # ⛔ **ИМЯ МАТЕРИ ИСПРАВЛЕНО 20.09.2026: «НАТАЛІЯ», не «Настасія».**
                        # Стояло «Настасія» с первого чтения; л. 354об перечитан владельцем
@@ -117,14 +117,14 @@ dmitrievy_gory_births_1907 = birth_records(
                        # ⇒ расхождение с «Наталіей Георгіевой» 1892–1912 гг. в этом году
                        # ИСЧЕЗАЕТ, и запись возвращается к тому же Иоанну Михайлову.
                        birth(64, Gender.FEMALE, 5, 6,
-                             child=person("Пелагия"),
-                             father=person("Иоанн", "Михайлов", last_name_orig="Кекев"),
-                             mother=person("Наталия", "Георгиева"),
-                             god_parent1=person("Иоанн", "Иоаннов", last_name_orig="Ковязин"),
-                             god_parent2=person("Ольга", "Никитина", last_name_orig="Сугробова", status="учительница церковно-приходской школы")),
+                             child=person("Пелагія"),
+                             father=person("Іоаннъ", "Михайловъ", last_name_orig="Кекевъ"),
+                             mother=person("Наталія", "Георгіева", status=PEASANT_WIFE),
+                             god_parent1=person("Іоаннъ", "Іоанновъ", last_name_orig="Ковязинъ", residence="Истобенск", comment="Вятской губ. Орловского уезда, с. Истобенска"),
+                             god_parent2=person("Ольга", "Никитина", last_name_orig="Суглобова", status="учительница церковно-приходской школы девица")),
                        ),
           ),
-    *page("360об", reviewed=False,
+    *page("360об",
           *birth_month(Month.DECEMBER,
                        # САМАЯ РАННЯЯ запись пары, и она же третий раз за год называет **Пелагию Феодорову** —
                        # первую жену Феодора Иоаннова, чьё имя до сих пор было известно только с 1910 г. (л.
@@ -133,46 +133,47 @@ dmitrievy_gory_births_1907 = birth_records(
                        # около середины 1905 г., — года, который ещё не прочитан ⚠ **Первенство снято
                        # 05.09.2026**: Феодор Иванович Кекев назван раньше — рождение 1893 № 32, 1893-09-06.
                        birth(82, Gender.FEMALE, 15, 16,
-                             child=person("Татиана"),
-                             father=person("Феодор", "Иоаннов", last_name_orig="Кекев"),
-                             mother=person("Пелагия", "Феодорова"),
-                             god_parent1=person("Николай", "Иоаннов", last_name_orig="Филин", status=PEASANT_SON),
-                             god_parent2=person("Мария", "Феодорова", last_name_orig="Орехова", status=PEASANT_WIDOW)),
+                             child=person("Татіана"),
+                             father=person("Ѳеодоръ", "Іоанновъ", last_name_orig="Кекевъ"),
+                             mother=person("Пелагія", "Ѳеодорова", status=PEASANT_WIFE),
+                             god_parent1=person("Николай", "Іоанновъ", last_name_orig="Филинъ", status=PEASANT_SON),
+                             god_parent2=person("Марія", "Ѳеодорова", last_name_orig="Орѣхова", status=PEASANT_WIDOW)),
                        ),
           ),
     # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа.
-    # reviewed=False: прочитано по сканам один раз, не вычитано.
-    *page("334об", reviewed=False,
+    # Вычитаны владельцем 01.12.2026.
+    *page("334об",
           *birth_month(Month.JANUARY,
                        # мать — Мария Георгиевна Кекева (брак 1903 № 7 с Феодором Филипповичем Шимаряновым)
                        birth(2, Gender.MALE, 3, 4,
                              child=person("Михаилъ"),
                              father=person("Ѳеодоръ", "Филипповъ", last_name_orig="Шимаряновъ"),
-                             mother=person("Марія", "Георгіева", status=PEASANT_SPOUSE),
+                             mother=person("Марія", "Георгіева", status=PEASANT_WIFE),
                              god_parent1=person("Павелъ", "Филипповъ", last_name_orig="Шимаряновъ", status=SOLDIER_SON),
                              god_parent2=person("Александра", "Іоаннова", last_name_orig="Шимарянова", status=PEASANT_ZHONKA)),
                        ),
           ),
-    *page("343об", reviewed=False,
+    *page("343об",
           *birth_month(Month.MAY,
                        # мать — Дарья Ивановна Кекева (брак 1888 № 14 с Николаем Максимовичем Мирошкиным); восприемница —
                        # её дочь Параскева Николаевна Мирошкина
                        birth(28, Gender.FEMALE, 22, 23,
                              child=person("Елена"),
                              father=person("Николай", "Максимовъ", last_name_orig="Мирошкинъ"),
-                             mother=person("Дарія", "Іоаннова", status=PEASANT_SPOUSE),
-                             god_parent1=person("Павелъ", "Максимовъ", last_name_orig="Масилихинъ", status=PEASANT_SON),
+                             mother=person("Дарія", "Іоаннова", status=PEASANT_WIFE),
+                             god_parent1=person("Павелъ", "Максимовъ", last_name_orig="Маслихинъ", status=PEASANT_SON),
                              god_parent2=person("Параскева", "Николаева", last_name_orig="Мирошкина", status=PEASANT_MAIDEN)),
                        ),
           ),
-    *page("356об", reviewed=False,
+    *page("356об",
           *birth_month(Month.NOVEMBER,
                        # мать — Елена Игнатьевна Кекева (брак 1897 № 12 с Алексеем Наумовичем Ивановым)
                        birth(55, Gender.MALE, 7, 8,
                              child=person("Іоаннъ"),
-                             father=person("Алексій", "Наумовъ", last_name_orig="Ивановъ", comment="фамилия в записи не написана"),
-                             mother=person("Елена", "Игнатіева", status=PEASANT_SPOUSE),
-                             comment="восприемники на л. 357 закрыты подшитым свидетельством о рождении советского времени"),
+                             father=person("Алексій", "Наумовъ", comment="фамилия в записи не написана"),
+                             mother=person("Елена", "Игнатіева", status=PEASANT_WIFE),
+                             god_parent1=person("Михаилъ", "Косминъ", last_name_orig="Зонинъ", status=PEASANT_SON),
+                             god_parent2=person("Марія", "Іоаннова", last_name_orig="Мокева", status=PEASANT_MAIDEN)),
                        ),
           ),
     defaults=DEFAULTS,

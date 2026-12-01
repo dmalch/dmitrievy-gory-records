@@ -22,7 +22,7 @@ from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_ZHONKA, 
 # первой и второй того же года; Земсковых нет. Год тяжёлый для младенцев:
 # в июле «поносом» унесено 8 мальчиков и 6 девочек, осенью идёт коклюш.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Proofread by the owner on the review page (server), 01.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -30,7 +30,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_deaths_1908 = death_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1908,
-    *page("407об", reviewed=False,
+    *page("407об",
           *death_month(Month.JANUARY,
                        # ПЕРВАЯ запись части третьей и единственная взрослая Кекева, умершая в селе в этом
                        # году. «Крестьянская жёнка», то есть замужняя, 21 года (род. ок. 1887 г.); мужа
@@ -40,12 +40,12 @@ dmitrievy_gory_deaths_1908 = death_records(
                        # прямого свидетельства нет ни в той записи, ни в этой. Погребена «на отдалённомъ
                        # кладбищѣ» — формула, которой писец открывает год и дальше отсылает к ней «тамъ же»
                        death(1, Gender.FEMALE, 16, 18,
-                             deceased=person("Матрона", "Иоаннова", last_name_orig="Кекева", status=PEASANT_ZHONKA),
+                             deceased=person("Матрона", "Іоаннова", last_name_orig="Кекева", status=PEASANT_ZHONKA),
                              age=21,
                              cause_of_death=DROPSY),
                        ),
           ),
-    *page("411об", reviewed=False,
+    *page("411об",
           *death_month(Month.JULY,
                        # это младенец, рождённый 14 января того же года (запись о рождении № м6, л. 380об):
                        # оба конца жизни — на одном развороте дела. И запись о смерти решает спор об отчестве
@@ -53,30 +53,31 @@ dmitrievy_gory_deaths_1908 = death_records(
                        # рождении — описка. Умер в разгар июльской волны поноса: из четырнадцати погребённых в
                        # этом месяце одиннадцать — «отъ поноса», и почти все младенцы
                        death(24, Gender.MALE, 25, 27,
-                             deceased=person("Павел"), age="полгода",
-                             relatives=[relative(person("Михаил", "Симеонов", last_name_orig="Кикев"), Relationship.FATHER)],
+                             deceased=person("Павелъ"), age="½",
+                             relatives=[relative(person("Михаилъ", "Симеоновъ", last_name_orig="Кикевъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-    *page("414об", reviewed=False,
+    *page("414об",
           *death_month(Month.SEPTEMBER,
                        # дочь, о которой корпус не знал: полутора лет, то есть рождена около марта 1907 г., —
                        # года, который ещё не прочитан. Родителям она не первая потеря и не последняя: в марте
                        # того же 1908 г. у них родилась Мария (запись о рождении № ж20, л. 388об), а в 1910 г.
                        # — ещё дочь (л. 165об). Умерла в осеннюю волну коклюша
                        death(34, Gender.FEMALE, 28, 30,
-                             deceased=person("Анна"), age="полтора года",
-                             relatives=[relative(person("Евфимий", "Иоаннов", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
+                             deceased=person("Анна"), age="1½",
+                             relatives=[relative(person("Евфимій", "Іоанновъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
                              cause_of_death=WHOOPING_COUGH),
                        ),
           ),
-    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа. reviewed=False.
-    *page("412об", reviewed=False,
+    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа. Вычитаны 01.12.2026.
+    *page("412об",
           *death_month(Month.AUGUST,
                        # Василий — сын Григория Петровича Рыбкина и Дарьи Романовны Кекевой, род. 12.03.1908 (ч. 1, № м21)
                        death(28, Gender.MALE, 5, 7,
-                             deceased=person("Василій"), age="5 мес", comment="в подлиннике «около 5 мѣс.»",
-                             relatives=[relative(person("Григорій", "Петровъ", last_name_orig="Рыбкинъ"), Relationship.FATHER)]),
+                             deceased=person("Василій"), age="5 мес",
+                             relatives=[relative(person("Григорій", "Петровъ", last_name_orig="Рыбкинъ"), Relationship.FATHER)],
+                             cause_of_death=DIARRHEA),
                        ),
           ),
     defaults=DEFAULTS,

@@ -19,7 +19,7 @@ from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 # ⚠ **Возраст единственной записи ИСПРАВЛЕН при разборе 1906 года**: «1½ мца» —
 # полтора месяца, а не полтора года, и младенец родился 26 ноября 1906 г.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Proofread by the owner on the review page (server), 01.12.2026.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -27,7 +27,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_deaths_1907 = death_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1907,
-    *page("369об", reviewed=False,
+    *page("369об",
           *death_month(Month.JANUARY,
                        # ⚠ ВОЗРАСТ В ИСТОЧНИКЕ — «1½ **мца**», то есть полтора МЕСЯЦА, а не полтора года: при
                        # первом чтении 1907 г. единица меры была прочитана неверно, и из неё выведено рождение
@@ -40,18 +40,19 @@ dmitrievy_gory_deaths_1907 = death_records(
                        # «отъ Скарлатины». У Феодора Иоаннова это не последняя потеря — в 1910 г. умрёт
                        # четырёхмесячный Алексий (л. 421об), в 1913 г. двухлетний Василий (л. 117об д.199)
                        death(3, Gender.MALE, 5, 7,
-                             deceased=person("Николай"), age="1 мес 15 дн",
-                             relatives=[relative(person("Феодор", "Иоаннов", last_name_orig="Кекев"), Relationship.FATHER)],
+                             deceased=person("Николай"), age="1½ мес",
+                             relatives=[relative(person("Ѳеодоръ", "Іоанновъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
                              cause_of_death=SCARLATINA),
                        ),
           ),
-    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа. reviewed=False.
-    *page("377об", reviewed=False,
+    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа. Вычитаны 01.12.2026.
+    *page("377об",
           *death_month(Month.OCTOBER,
                        # Любовь — дочь Иоанна Евфимиевича Юкачева и Матроны Романовны Кекевой, род. 16.09.1906 (1906 ч. 1, № ж52)
                        death(44, Gender.FEMALE, 29, 31,
                              deceased=person("Любовь"), age=1,
-                             relatives=[relative(person("Іоаннъ", "Евфиміевъ", last_name_orig="Юкачевъ"), Relationship.FATHER)]),
+                             relatives=[relative(person("Іоаннъ", "Евфиміевъ", last_name_orig="Юкачевъ"), Relationship.FATHER)],
+                             cause_of_death="болезнь в горле"),
                        ),
           ),
     defaults=DEFAULTS,

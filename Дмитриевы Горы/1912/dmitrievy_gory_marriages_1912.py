@@ -56,25 +56,25 @@ dmitrievy_gory_marriages_1912 = marriage_records(
                                    groom=person("Иаков", "Сильвестров", last_name_orig="Кекев", status=PEASANT_SON),
                                    groom_marriage_num=1, groom_age=20,
                                    bride=person("Мария", "Иоаннова", last_name_orig="Орехова", status=PEASANT_DAUGHTER),
-                                   bride_marriage_num=1, bride_age="17 лет 6 мес",
+                                   bride_marriage_num=1, bride_age="17½",
                                    witness1=person("Николай", "Максимов", last_name_orig="Мирошкин"),
                                    witness2=person("Александр", "Иванов", last_name_orig="Евдокимов", status=MESHCHANIN),
                                    witness3=person("Стефан", "Георгиев", last_name_orig="Домов"),
                                    witness4=person("Даниил", "Петров", last_name_orig="Афонин"),
-                                   comment="в источнике возраст невесты — «17½». ЭТО ВЕНЧАНИЕ ИМЕНУЕТ ЖЕНУ: далее "
+                                   comment="ЭТО ВЕНЧАНИЕ ИМЕНУЕТ ЖЕНУ: далее "
                                            "она «Марія Іоаннова» и в 1914 г. (л. 134об), а «Наталія Іоаннова» "
                                            "записи 1913 г. (л. 87об) — описка писца. На поле поздняя приписка "
                                            "синим: «бракъ расторгнутъ, Пенза 1927 годъ»"),
                           marriage(24, 3,
                                    groom=person("Александр", "Димитриев", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"),
-                                   groom_marriage_num=1, groom_age="25 лет 6 мес",
+                                   groom_marriage_num=1, groom_age="25½",
                                    bride=person("Екатерина", "Андреева", last_name_orig="Романшина", status=PEASANT_DAUGHTER),
                                    bride_marriage_num=1, bride_age=19,
                                    witness1=person("Николай", "Максимов", last_name_orig="Мирошкин"),
                                    witness2=person("Александр", "Иванов", last_name_orig="Евдокимов", status=MESHCHANIN),
                                    witness3=person("Стефан", "Георгиев", last_name_orig="Домов"),
                                    witness4=person("Даниил", "Петров", last_name_orig="Афонин"),
-                                   comment="в источнике возраст жениха — «25½»; в графе звания «крестьянскій сынъ» "
+                                   comment="в графе звания «крестьянскій сынъ» "
                                            "зачёркнуто и надписано «зап. солдатъ». Это венчание той пары, что "
                                            "крестит Алексия в 1914 г. (л. 128об, там фамилия писана «Кикевъ») и "
                                            "стоит в книге 1918 г. (л. 260об); девичья фамилия жены — Романшина"),
@@ -84,14 +84,14 @@ dmitrievy_gory_marriages_1912 = marriage_records(
           *marriage_month(Month.OCTOBER,
                           marriage(33, 3,
                                    groom=person("Павел", "Михайлов", last_name_orig="Мирошкин", status=PEASANT_SON),
-                                   groom_marriage_num=1, groom_age="18 лет 6 мес",
+                                   groom_marriage_num=1, groom_age="18½",
                                    bride=person("Мария", "Иоаннова", last_name_orig="Кекева", status=PEASANT_DAUGHTER),
                                    bride_marriage_num=1, bride_age=17,
                                    witness1=person("Николай", "Максимов", last_name_orig="Мирошкин"),
                                    witness2=person("Александр", "Иванов", last_name_orig="Евдокимов", status=MESHCHANIN),
                                    witness3=person("Стефан", "Георгиев", last_name_orig="Домов"),
                                    witness4=person("Даниил", "Петров", last_name_orig="Афонин"),
-                                   comment="в источнике возраст жениха — «18½». После этого венчания невеста и "
+                                   comment="После этого венчания невеста и "
                                            "становится той «кр. жёнкой Маріей Іоанновой Кекевой», что "
                                            "восприемница в 1913 г. (л. 87об) и дважды в 1915 г. (лл. 205об, "
                                            "212об) — фамилию она сохраняет девичью, как это принято в здешних "

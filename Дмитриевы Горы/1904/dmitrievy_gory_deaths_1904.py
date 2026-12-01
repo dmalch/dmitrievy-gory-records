@@ -1,5 +1,6 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, death_month,
                           death_records, page, person, relative)
+from verso.ru.dsl.causes_of_death import CONSUMPTION, DEBILITY, NATURAL, WHOOPING_COUGH
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_WIDOW,
                                    SOLDIER)
 
@@ -17,11 +18,8 @@ from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE,
 # крестьянская вдова 76 лет, — по возрасту и имени это вдова **Максима
 # Антоновича Кикева, хозяина двора 5 переписи 1897 г.** (там ей 70 лет).
 #
-# ⚠ **Графа «отъ чего умеръ» построчно НЕ выверена.** Столбец прочитан, но
-# сопоставление строк recto записям verso в этом году не доведено до конца, и
-# причины смерти в записи не заводятся — лучше пусто, чем неверно.
-#
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Причины смерти заведены по вычитке владельца на сервере (27.11.2026), строка recto
+# к записи verso по окнам scans.toml. Все семь записей вычитаны.
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -29,7 +27,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_deaths_1904 = death_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1904,
-    *page("243об", reviewed=False,
+    *page("243об",
           *death_month(Month.MARCH,
                        # ПЕРВЫЙ взрослый Кекев-мужчина, найденный проходом. Сорока одного года, то есть род.
                        # около 1863 г. ⚠ И он ставит задачу: в августе того же года «Андрей Іоанновъ Кекевъ и
@@ -47,18 +45,20 @@ dmitrievy_gory_deaths_1904 = death_records(
                        # Александры; второй Андрей Иоаннов, муж Евфросинии Афанасиевой, жив и крестит детей
                        # дальше
                        death(9, Gender.MALE, 2, 7,
-                             deceased=person("Андрей", "Иоаннов", last_name_orig="Кекев"),
-                             age=41),
+                             deceased=person("Андрей", "Іоанновъ", last_name_orig="Кекевъ"),
+                             age=41,
+                             lag_note="так в подлиннике"),
                        death(6, Gender.FEMALE, 6, 8,
-                             deceased=person("Евдокия", "Андреева", last_name_orig="Кекева", status=PEASANT_MAIDEN),
+                             deceased=person("Евдокія", "Андреева", last_name_orig="Кекева", status=PEASANT_MAIDEN),
                              age=9,
+                             cause_of_death=CONSUMPTION,
                              comment="через четыре дня после Андрея Иоаннова, и по отчеству — его дочь: "
                                      "девяти лет, то есть род. около 1895 г. «Крестьянская дѣвица» здесь "
                                      "значит просто незамужняя. В мае у той же семьи умрёт годовалая "
                                      "Александра (запись № ж10)"),
                        ),
           ),
-    *page("244об", reviewed=False,
+    *page("244об",
           *death_month(Month.MAY,
                        # третья смерть в том же дворе за два месяца — годовалая дочь. ✅ Разбор 1903 года дал
                        # ей точную дату рождения и НАЗВАЛ МАТЬ: **род. 15 апреля 1903 г.** от Андрея Иоаннова
@@ -67,10 +67,11 @@ dmitrievy_gory_deaths_1904 = death_records(
                        # вторым браком за Алексия Николаева Прошина (брак № 6, л. 237об)
                        death(10, Gender.FEMALE, 3, 5,
                              deceased=person("Александра"), age=1,
-                             relatives=[relative(person("Андрей", "Иоаннов", last_name_orig="Кекев"), Relationship.FATHER)]),
+                             relatives=[relative(person("Андрей", "Іоанновъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
+                             cause_of_death=DEBILITY),
                        ),
           ),
-    *page("245об", reviewed=False,
+    *page("245об",
           *death_month(Month.AUGUST,
                        # ЭТО, по всей видимости, **вдова Максима Антоновича Кикева**, хозяина двора 5 переписи
                        # 1897 г.: там его жена — «Федора Петрова, 70 лет», то есть в августе 1904 г. ей 77, а
@@ -79,11 +80,12 @@ dmitrievy_gory_deaths_1904 = death_records(
                        # известного до сих пор только строкой переписи, и сам Максим Антонович к 1904 г. уже
                        # умер
                        death(15, Gender.FEMALE, 3, 5,
-                             deceased=person("Феодора", "Петрова", last_name_orig="Кекева", status=PEASANT_WIDOW),
-                             age=76),
+                             deceased=person("Ѳеодора", "Петрова", last_name_orig="Кекева", status=PEASANT_WIDOW),
+                             age=76,
+                             cause_of_death=NATURAL),
                        ),
           ),
-    *page("247об", reviewed=False,
+    *page("247об",
           *death_month(Month.SEPTEMBER,
                        # ещё одна дочь Евфимия Иоанновича, о которой корпус не знал: года и восьми месяцев. ✅
                        # Разбор 1902 года дал точную дату — **7 декабря 1902 г.** (запись о рождении № ж70, л.
@@ -93,28 +95,28 @@ dmitrievy_gory_deaths_1904 = death_records(
                        # (1903), Мария (1905), Анна (1907) и вторая Мария (1908), — и из первых трёх не выжила
                        # ни одна
                        death(21, Gender.FEMALE, 3, 5,
-                             deceased=person("Татиана"), age="1 г 8 мес",
-                             relatives=[relative(person("Евфимий", "Иоаннов", last_name_orig="Кекев", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)]),
+                             deceased=person("Татіана"), age="1 г 8 мес",
+                             relatives=[relative(person("Евфимій", "Іоанновъ", last_name_orig="Кекевъ", status=SOLDIER, comment="запасный солдат"), Relationship.FATHER)],
+                             cause_of_death=WHOOPING_COUGH),
                        ),
           ),
-    *page("249об", reviewed=False,
+    *page("249об",
           *death_month(Month.DECEMBER,
-                       # НОВЫЙ отец, и отчество у него редкое: **Иоанн Никитин Кекев**. В корпусе Никитичей
-                       # нет вовсе, а «Параскева/Пелагия Никитина Кекева», ходящая восприемницей в 1904–1908
-                       # гг., носит это отчество по отцу, а фамилию по мужу — так что родня они или
-                       # однофамильцы, сказать нечего. Сын, в источнике «3½», род. около середины 1901 г.
+                       # Отец — **Іоаннъ Михайловъ Кекевъ** (вычитка владельца 27.11.2026; прежнее чтение
+                       # «Иоанн Никитин» снято). Сын, в источнике «3½», — Іоаннъ 1901 г. (ч. 1 № м20,
+                       # род. 11.06.1901, тот же отец): «3 г 6 мес» к 21.12.1904 сходится точно
                        death(41, Gender.MALE, 21, 23,
-                             deceased=person("Иоанн"), age="3 г 6 мес",
-                             relatives=[relative(person("Иоанн", "Никитин", last_name_orig="Кекев"), Relationship.FATHER)]),
+                             deceased=person("Іоаннъ"), age="3 г 6 мес",
+                             relatives=[relative(person("Іоаннъ", "Михайловъ", last_name_orig="Кекевъ"), Relationship.FATHER)]),
                        ),
           ),
-    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа. reviewed=False.
-    *page("244об", reviewed=False,
+    # Вторая волна (09.11.2026): дети замужних дочерей Кекевых, найденные по имени мужа; вычитано 27.11.2026.
+    *page("244об",
           *death_month(Month.APRIL,
                        # Тимофей — сын Николая Максимовича Мирошкина и Дарьи Ивановны Кекевой, род. 21.02.1903 (двойня;
                        # 1903 ч. 1, № м5)
                        death(18, Gender.MALE, 19, 21,
-                             deceased=person("Тимоѳей"), age="1 г 2 мес",
+                             deceased=person("Тимофѣй"), age="1 г 2 мес",
                              relatives=[relative(person("Николай", "Максимовъ", last_name_orig="Мирошкинъ"), Relationship.FATHER)]),
                        ),
           ),

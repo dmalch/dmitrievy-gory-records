@@ -1,6 +1,6 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, death_month,
                           death_records, page, person, relative)
-from verso.ru.dsl.causes_of_death import MEASLES, SCARLATINA, WEAKNESS
+from verso.ru.dsl.causes_of_death import DEBILITY, MEASLES, SCARLATINA
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
 # Метрическая книга Покровской церкви с. Димитриевы Горы за 1905 г.,
@@ -17,7 +17,7 @@ from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 # у **Георгия Иоаннова** — двое детей за двое суток; у **Феодора Игнатиева** —
 # двухмесячный сын, рождённый 11 февраля.
 #
-# reviewed=False: read once from the scans, not yet checked back against them.
+# Вычитано владельцем на странице сервера 28–30.11.2026 (перенесено pull).
 
 DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=PEASANT_MALE,
                           status_female=PEASANT_FEMALE)
@@ -25,7 +25,7 @@ DEFAULTS = RecordDefaults(residence="Дмитриевы Горы", status_male=P
 dmitrievy_gory_deaths_1905 = death_records(
     "ГАВО", "590", "12", "198", "Дмитриевы Горы", "Покровская",
     1905,
-    *page("278об", reviewed=False,
+    *page("278об",
           *death_month(Month.MARCH,
                        # это младенец, рождённый **17 августа 1904 г.** (запись о рождении № м48, л. 226об
                        # 1904 г.). ⚠ В графе возраста стоит «7» БЕЗ ЕДИНИЦЫ МЕРЫ, и при первом чтении было
@@ -39,64 +39,53 @@ dmitrievy_gory_deaths_1905 = death_records(
                        # ⇒ голое число у этой руки не гарантирует годов, и переносить правило на другие записи
                        # нельзя. ⚠⚠ Отец же ставит отдельный вопрос — «Андрей Іоанновъ Кекевъ», 41 года,
                        # ПОХОРОНЕН 7 марта 1904 г. (ч. 3 1904 г., № м9), за пять месяцев до рождения этого
-                       # Павла; см. комментарий записи 1904 года
+                       # Павла; см. комментарий записи 1904 года. Вычитка владельца 11.2026 держит голое «7»
+                       # источника (age=7), как написано
                        death(5, Gender.MALE, 13, 15,
-                             deceased=person("Павел"), age="7 мес",
-                             relatives=[relative(person("Андрей", "Иоаннов", last_name_orig="Кекев"), Relationship.FATHER)],
-                             cause_of_death=WEAKNESS),
+                             deceased=person("Павелъ"), age=7,
+                             relatives=[relative(person("Андрей", "Іоанновъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
+                             cause_of_death=DEBILITY),
                        death(6, Gender.MALE, 15, 17,
                              deceased=person("Николай"), age="5 мес",
-                             relatives=[relative(person("Косма", "Романов", last_name_orig="Кекев"), Relationship.FATHER)],
-                             cause_of_death=MEASLES,
-                             comment="это младенец, рождённый **12 ноября 1904 г.** (запись о рождении № м58, "
-                                     "л. 232об 1904 г.): «5 мѣсяцевъ» источника округлены — ему было четыре. "
-                                     "Пара Косма Романов + Параскева Антипина прослеживается теперь с 1904 г."),
+                             relatives=[relative(person("Косма", "Романовъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
+                             cause_of_death=MEASLES),
                        ),
           ),
-    *page("279об", reviewed=False,
+    *page("279об",
           *death_month(Month.APRIL,
                        death(11, Gender.MALE, 16, 18,
-                             deceased=person("Иоанн"), age="2 мес",
-                             relatives=[relative(person("Феодор", "Игнатиев", last_name_orig="Кекев"), Relationship.FATHER)],
-                             cause_of_death=WEAKNESS,
-                             comment="это младенец, рождённый 11 февраля того же года (запись о рождении № м10, "
-                                     "л. 252об): оба конца жизни в одной книге, возраст сходится день в день"),
+                             deceased=person("Іоаннъ"), age="2 мес",
+                             relatives=[relative(person("Ѳеодоръ", "Игнатіевъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
+                             cause_of_death=DEBILITY),
                        ),
           ),
-    *page("285об", reviewed=False,
+    *page("285об",
           *death_month(Month.OCTOBER,
                        death(33, Gender.MALE, 1, 2,
                              deceased=person("Николай"), age=4,
-                             relatives=[relative(person("Георгий", "Иоаннов", last_name_orig="Кекев"), Relationship.FATHER)],
-                             cause_of_death=SCARLATINA,
-                             comment="СЫН, о котором корпус не знал: четырёх лет, то есть рождён около 1901 г. "
-                                     "Пара Георгий Иоаннов + Анна Иоаннова прослеживалась с 1907 г. (л. 337об), "
-                                     "и это на шесть лет отодвигает её назад. На следующий день отец хоронит и "
-                                     "дочь (запись № ж44)"),
-                       # дочь того же Георгия Кекева (отчества писец на этот раз не поставил), рождённая **17
+                             relatives=[relative(person("Георгій", "Іоанновъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
+                             cause_of_death=SCARLATINA),
+                       # дочь того же Георгия Іоаннова Кекева (при первом чтении — без отчества), рождённая **17
                        # января 1904 г.** (запись о рождении № ж5, л. 214об 1904 г.); «полтора года» источника
                        # округлены — ей был год и восемь месяцев. Умерла на другой день после брата, от той же
                        # скарлатины. ⚠ Имя было дано повторно: следующая Евдокия родится у этой пары 15
                        # февраля 1907 г. (л. 337об)
                        death(44, Gender.FEMALE, 2, 3,
-                             deceased=person("Евдокия"), age="1 г 6 мес",
-                             relatives=[relative(person("Георгий", last_name_orig="Кекев"), Relationship.FATHER)],
+                             deceased=person("Евдокія"), age="1½",
+                             relatives=[relative(person("Георгій", "Іоанновъ", last_name_orig="Кекевъ", status=PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=SCARLATINA),
                        death(45, Gender.FEMALE, 2, 4,
-                             deceased=person("Агафия"), age="8 мес",
-                             relatives=[relative(person("Сильвестр", "Алексиев", last_name_orig="Кикев"), Relationship.FATHER)],
-                             cause_of_death=WEAKNESS,
-                             comment="это близнец, рождённый 3 февраля того же года (запись о рождении № ж13, "
-                                     "л. 251об). Второй близнец, Феодор, умрёт 13 декабря (запись № м38). "
-                                     "Фамилия отца здесь «Кикевъ», в декабрьской записи — «Кекевъ»"),
+                             deceased=person("Агаѳія"), age="8 мес",
+                             relatives=[relative(person("Сильвестр", "Алексіевъ", last_name_orig="Кикевъ"), Relationship.FATHER)],
+                             cause_of_death=DEBILITY),
                        ),
           ),
-    *page("286об", reviewed=False,
+    *page("286об",
           *death_month(Month.DECEMBER,
                        death(38, Gender.MALE, 13, 15,
-                             deceased=person("Феодор"), age="10 мес 15 дн",
-                             relatives=[relative(person("Сильвестр", "Алексиев", last_name_orig="Кекев"), Relationship.FATHER)],
-                             cause_of_death=WEAKNESS,
+                             deceased=person("Ѳеодоръ"), age="10½ мес",
+                             relatives=[relative(person("Сильвестръ", "Алексіевъ", last_name_orig="Кекевъ"), Relationship.FATHER)],
+                             cause_of_death=DEBILITY,
                              comment="второй близнец записи о рождении № м5 (л. 251об), в источнике «10½ "
                                      "мѣсяцевъ». Сильвестр Алексиев потерял в этом году обоих детей, рождённых "
                                      "3 февраля, — сестру в октябре, его в декабре"),

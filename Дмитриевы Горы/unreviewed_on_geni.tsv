@@ -5,64 +5,6 @@
 # Изменённая без вычитки запись остаётся на Geni, только если её строку перепривязать
 # (`make review-ratchet-rebind`): тот же вызов, номер, пол и лист, строка на строку.
 # файл	отпечаток	запись
-1904/dmitrievy_gory_deaths_1904.py	5aabfa1e80fd983b	death 9 м, л. 243об
-1904/dmitrievy_gory_deaths_1904.py	3850753a7bc1c0c6	death 6 ж, л. 243об
-1904/dmitrievy_gory_deaths_1904.py	b33b89540b7b74b8	death 10 ж, л. 244об
-1904/dmitrievy_gory_deaths_1904.py	aa702995b2c1ff7c	death 15 ж, л. 245об
-1904/dmitrievy_gory_deaths_1904.py	2b0f251bf89baa61	death 21 ж, л. 247об
-1904/dmitrievy_gory_deaths_1904.py	842edf05d7b900d7	death 41 м, л. 249об
-1904/dmitrievy_gory_marriages_1904.py	56eb9b0a8b50c2d0	marriage 6, л. 237об
-1904/dmitrievy_gory_marriages_1904.py	afe1e8168f4de9d5	marriage 12, л. 239об
-1904/dmitrievy_gory_marriages_1904.py	699d0c06b0d2f9db	marriage 13, л. 239об
-1904/dmitrievy_gory_marriages_1904.py	04eedb7afe0e6e7c	marriage 22, л. 241об
-1905/dmitrievy_gory_births_1905.py	0c5c1fd6b92f1ea7	birth 5 м, л. 251об
-1905/dmitrievy_gory_births_1905.py	e9e7a7b4efa58b87	birth 13 ж, л. 251об
-1905/dmitrievy_gory_births_1905.py	52d667746f5c56cb	birth 10 м, л. 252об
-1905/dmitrievy_gory_births_1905.py	0d14b75b52f856f0	birth 26 ж, л. 254об
-1905/dmitrievy_gory_births_1905.py	4e40fb893d4d79fd	birth 47 ж, л. 262об
-1905/dmitrievy_gory_births_1905.py	319d86a6fa5d491a	birth 51 м, л. 263об
-1905/dmitrievy_gory_births_1905.py	6c5a2e845290aae0	birth 62 ж, л. 265об
-1905/dmitrievy_gory_deaths_1905.py	5f068388e31deca5	death 5 м, л. 278об
-1905/dmitrievy_gory_deaths_1905.py	7b3685550ae57f6b	death 6 м, л. 278об
-1905/dmitrievy_gory_deaths_1905.py	3b7c7c187483ba9e	death 11 м, л. 279об
-1905/dmitrievy_gory_deaths_1905.py	c4a0bec67fcb9443	death 33 м, л. 285об
-1905/dmitrievy_gory_deaths_1905.py	ba757effef494dd4	death 44 ж, л. 285об
-1905/dmitrievy_gory_deaths_1905.py	4ad450f7902215bd	death 45 ж, л. 285об
-1905/dmitrievy_gory_deaths_1905.py	1b9c0bf8f6d11cd8	death 38 м, л. 286об
-1905/dmitrievy_gory_marriages_1905.py	47639cc898da0b77	marriage 8, л. 271об
-1905/dmitrievy_gory_marriages_1905.py	5a9637f012378c08	marriage 18, л. 273об
-1905/dmitrievy_gory_marriages_1905.py	7992313ff8c5357a	marriage 23, л. 273об
-1906/dmitrievy_gory_births_1906.py	b09d849168099e5f	birth 3 ж, л. 288об
-1906/dmitrievy_gory_births_1906.py	e6d9430dab914b34	birth 11 ж, л. 293об
-1906/dmitrievy_gory_births_1906.py	1fb1886945c1a7e3	birth 19 ж, л. 295об
-1906/dmitrievy_gory_births_1906.py	6491f9c3b58c906f	birth 50 м, л. 304об
-1906/dmitrievy_gory_births_1906.py	6c6733e3c7f8cc0d	birth 54 м, л. 305об
-1906/dmitrievy_gory_births_1906.py	02cd1925841ce828	birth 46 ж, л. 306об
-1906/dmitrievy_gory_births_1906.py	760a8d8788e14ecb	birth 66 ж, л. 310об
-1906/dmitrievy_gory_births_1906.py	86852e1075ecef41	birth 72 м, л. 310об
-1906/dmitrievy_gory_births_1906.py	3b0768ccab9a03e0	birth 74 м, л. 310об
-1906/dmitrievy_gory_deaths_1906.py	656c0b1bc8977eb8	death 28 ж, л. 327об
-1906/dmitrievy_gory_deaths_1906.py	679fc43b91e8b288	death 30 ж, л. 327об
-1906/dmitrievy_gory_deaths_1906.py	dbfe42afc901f028	death 49 ж, л. 331об
-1906/dmitrievy_gory_marriages_1906.py	ae27a2b46f370c53	marriage 5, л. 313об
-1907/dmitrievy_gory_births_1907.py	2deb5e791efcf52e	birth 2 ж, л. 334об
-1907/dmitrievy_gory_births_1907.py	636d7e8eaa9e42e5	birth 10 ж, л. 337об
-1907/dmitrievy_gory_births_1907.py	bd8827a7fd76a062	birth 29 м, л. 344об
-1907/dmitrievy_gory_births_1907.py	b79cda5861a8ffbf	birth 64 ж, л. 354об
-1907/dmitrievy_gory_births_1907.py	6e4da42c0b882bdd	birth 82 ж, л. 360об
-1907/dmitrievy_gory_deaths_1907.py	ed49458d0699047c	death 3 м, л. 369об
-1907/dmitrievy_gory_marriages_1907.py	002d036eb5fcc50d	marriage 18, л. 366об
-1908/dmitrievy_gory_births_1908.py	8aff8f70b8654cbf	birth 2 м, л. 379об
-1908/dmitrievy_gory_births_1908.py	0c5e8c2adb2994db	birth 6 м, л. 380об
-1908/dmitrievy_gory_births_1908.py	ca366a840abb67fd	birth 14 ж, л. 386об
-1908/dmitrievy_gory_births_1908.py	011373a31cf0b4b0	birth 20 ж, л. 388об
-1908/dmitrievy_gory_births_1908.py	a10af70017e1041a	birth 53 м, л. 396об
-1908/dmitrievy_gory_births_1908.py	cebfe9e1a4b2f7bb	birth 59 ж, л. 396об
-1908/dmitrievy_gory_deaths_1908.py	ee27c200b8fcb7f2	death 1 ж, л. 407об
-1908/dmitrievy_gory_deaths_1908.py	3c5bd3126dc39b0e	death 24 м, л. 411об
-1908/dmitrievy_gory_deaths_1908.py	50a879f0411833ac	death 34 ж, л. 414об
-1908/dmitrievy_gory_marriages_1908.py	758d8acc13ecdd19	marriage 15, л. 405об
-1908/dmitrievy_gory_marriages_1908.py	7a36e484623c8527	marriage 17, л. 405об
 1909/dmitrievy_gory_births_1909.py	9050a3dbd731619e	birth 16 ж, л. 191об
 1909/dmitrievy_gory_births_1909.py	7deffe91fa7d284a	birth 26 ж, л. 193об
 1909/dmitrievy_gory_births_1909.py	e6cce7024b507fd9	birth 51 ж, л. 199об
@@ -85,7 +27,7 @@
 1910/dmitrievy_gory_births_1910.py	6ae166d866937f95	birth 13 ж, л. 163об
 1910/dmitrievy_gory_births_1910.py	e7e51e7247c27ddc	birth 38 ж, л. 170об
 1910/dmitrievy_gory_births_1910.py	bc31b0788ab0fa0d	birth 45 м, л. 170об
-1910/dmitrievy_gory_births_1910.py	b7152b75449df87a	birth 45 ж, л. 173об
+1910/dmitrievy_gory_births_1910.py	b596f145edbeafbf	birth 45 ж, л. 173об
 1910/dmitrievy_gory_births_1910.py	c0f85f3015cef54e	birth 59 ж, л. 179об
 1910/dmitrievy_gory_deaths_1910.py	8fe87d47c7a95e4b	death 23 м, л. 421об
 1910/dmitrievy_gory_deaths_1910.py	fd8f845c2594dbb6	death 44 м, л. 425об
@@ -115,10 +57,10 @@
 1912/dmitrievy_gory_deaths_1912.py	868c62d15270ce3e	death 33 ж, л. 78об
 1912/dmitrievy_gory_marriages_1912.py	ce1efe6bdcdab704	marriage 4, л. 61об
 1912/dmitrievy_gory_marriages_1912.py	8f818fd36ee4bad5	marriage 6, л. 61об
-1912/dmitrievy_gory_marriages_1912.py	0a55a31fd1d9d0c5	marriage 20, л. 65об
-1912/dmitrievy_gory_marriages_1912.py	fe7f6fa8bd9f43ae	marriage 24, л. 65об
-1912/dmitrievy_gory_marriages_1912.py	334d2fe77119cb94	marriage 33, л. 68об
-1913/dmitrievy_gory_births_1913.py	74a7beb26ae8a5d4	birth 11 ж, л. 83об
+1912/dmitrievy_gory_marriages_1912.py	0891c744886bdf15	marriage 20, л. 65об
+1912/dmitrievy_gory_marriages_1912.py	2a13ffa2631b71b2	marriage 24, л. 65об
+1912/dmitrievy_gory_marriages_1912.py	1bd9103664458761	marriage 33, л. 68об
+1913/dmitrievy_gory_births_1913.py	f432f3d541a0f166	birth 11 ж, л. 83об
 1913/dmitrievy_gory_births_1913.py	0052bac54f6c2925	birth 19 ж, л. 87об
 1913/dmitrievy_gory_births_1913.py	fc91d0b5b98997e3	birth 35 ж, л. 93об
 1913/dmitrievy_gory_births_1913.py	27b0df7bc4b79038	birth 53 м, л. 96об
@@ -128,10 +70,10 @@
 1913/dmitrievy_gory_deaths_1913.py	d91c754aecffe37b	death 9 м, л. 114об
 1913/dmitrievy_gory_deaths_1913.py	d503f60467cda890	death 18 м, л. 117об
 1913/dmitrievy_gory_deaths_1913.py	444f229e47b3b3f5	death 24 м, л. 118об
-1913/dmitrievy_gory_deaths_1913.py	b35b5a6c6533ce21	death 40 м, л. 120об
+1913/dmitrievy_gory_deaths_1913.py	40ff2b92656c6751	death 40 м, л. 120об
 1913/dmitrievy_gory_deaths_1913.py	dd8ba3d91e3f1592	death 36 ж, л. 121об
 1913/dmitrievy_gory_deaths_1913.py	84eaef537409887c	death 37 ж, л. 121об
-1913/dmitrievy_gory_marriages_1913.py	e32ef4db29393342	marriage 8, л. 107об
+1913/dmitrievy_gory_marriages_1913.py	6c83e6330898b37c	marriage 8, л. 107об
 1913/dmitrievy_gory_marriages_1913.py	a31b3713f4d94870	marriage 10, л. 107об
 1913/dmitrievy_gory_marriages_1913.py	408e41d6fee3045b	marriage 15, л. 109об
 1914/dmitrievy_gory_births_1914.py	3ff21ebf2c8568ae	birth 14 м, л. 128об
@@ -147,12 +89,12 @@
 1914/dmitrievy_gory_deaths_1914.py	f759995d9ae68077	death 20 м, л. 154об
 1914/dmitrievy_gory_deaths_1914.py	3c2d7bb2d5adf389	death 20 ж, л. 154об
 1914/dmitrievy_gory_marriages_1914.py	7124f1e5b4cd7840	marriage 12, л. 146об
-1914/dmitrievy_gory_marriages_1914.py	e0d54e62fc87db9a	marriage 13, л. 146об
+1914/dmitrievy_gory_marriages_1914.py	c6b375393363d411	marriage 13, л. 146об
 1915/dmitrievy_gory_births_1915.py	c3f45a88b85dd1c8	birth 22 ж, л. 163об
 1915/dmitrievy_gory_births_1915.py	6fe97260949733fc	birth 47 ж, л. 172об
 1915/dmitrievy_gory_births_1915.py	bb38e56ba5d1e4cd	birth 69 м, л. 176об
 1915/dmitrievy_gory_deaths_1915.py	eff6484d3fe4a255	death 9 м, л. 187об
-1915/dmitrievy_gory_marriages_1915.py	59eedee78a07b417	marriage 1, л. 182об
+1915/dmitrievy_gory_marriages_1915.py	64fb2213d8c65e91	marriage 1, л. 182об
 1916/dmitrievy_gory_births_1916.py	ccf2ecbb29d41f18	birth 17 м, л. 204об
 1916/dmitrievy_gory_births_1916.py	a31c1cf009796605	birth 25 м, л. 206об
 1916/dmitrievy_gory_births_1916.py	a68327cd79f03d19	birth 47 ж, л. 215об
@@ -163,8 +105,8 @@
 1917/dmitrievy_gory_births_1917.py	a02b3b8ec7c8630f	birth 18 м, л. 238об
 1917/dmitrievy_gory_deaths_1917.py	ac1fe4047145e42b	death 6 м, л. 284об
 1917/dmitrievy_gory_deaths_1917.py	c61ad02e7a0bceb0	death 24 ж, л. 253об
-1917/dmitrievy_gory_marriages_1917.py	a4170e47fc460ef7	marriage 5, л. 243об
-1917/dmitrievy_gory_marriages_1917.py	01d90b91107f46b6	marriage 14, л. 245об
+1917/dmitrievy_gory_marriages_1917.py	6d904e1eafb40c1f	marriage 5, л. 243об
+1917/dmitrievy_gory_marriages_1917.py	6500917bbe02dc95	marriage 14, л. 245об
 1918/dmitrievy_gory_births_1918.py	d22047d6784043e6	birth 15 ж, л. 260об
 1918/dmitrievy_gory_births_1918.py	7058b9c8698b6de8	birth 19 м, л. 261об
 1918/dmitrievy_gory_births_1918.py	b05a857c6fe7abb9	birth 23 м, л. 262об

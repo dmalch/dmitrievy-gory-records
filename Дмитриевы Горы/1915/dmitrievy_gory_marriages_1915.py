@@ -20,14 +20,14 @@ dmitrievy_gory_marriages_1915 = marriage_records(
           *marriage_month(Month.JANUARY,
                           marriage(1, 9,
                                    groom=person("Иван", "Максимов", last_name_orig="Липатов", status=PEASANT_SON),
-                                   groom_marriage_num=1, groom_age="17 лет 6 мес",
+                                   groom_marriage_num=1, groom_age="17½",
                                    bride=person("Евдокия", "Георгиева", last_name_orig="Кекева", status=PEASANT_DAUGHTER),
                                    bride_marriage_num=1, bride_age=18,
                                    witness1=person("Стефан", "Георгиев", last_name_orig="Домов", side=Side.GROOM),
                                    witness2=person("Стефан", "Михайлов", last_name_orig="Абашин", side=Side.GROOM),
                                    witness3=person("Димитрий", "Максимов", last_name_orig="Кекев", side=Side.BRIDE),
                                    witness4=person("Михаил", "Феодоров", last_name_orig="Костин", side=Side.BRIDE),
-                                   comment="в источнике возраст жениха — «17½». Поручители 1 и 2 — по женихе, "
+                                   comment="Поручители 1 и 2 — по женихе, "
                                            "3 и 4 — по невесте, так что Димитрий Максимов Кекев поручается за "
                                            "невесту. Невеста тремя днями раньше, ещё девицей, была восприемницей "
                                            "при рождении № м2 (л. 158об)"),
