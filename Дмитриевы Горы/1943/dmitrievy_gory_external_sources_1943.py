@@ -2,8 +2,8 @@ from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_re
                           wwii_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# ВОВ — pamyat-naroda.ru, события 1943 г. Внесены только люди, найденные в корпусе
-# (реестр всех карточек села — EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+# ai: ВОВ — pamyat-naroda.ru, события 1943 г. Внесены только люди, найденные в корпусе
+# ai: (реестр всех карточек села — EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
 dmitrievy_gory_external_sources_1943 = external_source_records(
     "Дмитриевы Горы",
     wwii_record(
@@ -14,8 +14,8 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
         rank="красноармеец",
         military_unit="132 стрелковая дивизия",
         marital_status=MARRIED,
-        # Донесение пишет «убит», но это опровергнуто (см. comment) — причина
-        # выбытия НЕ перенесена в поле: транслятор поставил бы ложную смерть.
+        # ai: Донесение пишет «убит», но это опровергнуто (см. comment) — причина
+        # ai: выбытия НЕ перенесена в поле: транслятор поставил бы ложную смерть.
         document_type=WwiiDocumentType.CASUALTY_REPORT,
         draft_board="Ляховский РВК, Горьковская обл., Ляховский р-н",
         date=EventDate(1943, Month.JULY, 7),
@@ -33,7 +33,7 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
             "уточняющий потери (ЦАМО 58-977526-33: «жив»). "
             "Место рождения в донесении: д. Дмитриевы горы Горьковской обл., Ляховского р-на. "
             "Корпус: восприемник «Сергий Онисимов Кондрушин», МК 1913 № 19."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Сергей", "Анисимович", "Кандрушин", residence="Дмитриевы Горы", occupation="крестьянин"),
@@ -61,7 +61,7 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
             "волосы светлые. Сообщить: жена Кандрушина Мария, д. Дмитриева Гора. "
             "Оборот: 24.7.1944 переведён из Dul. 130 Wartendorf, 10.8.1944 — в шталаг IV C; "
             "рабочие команды Waldthor, Trun VII."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Сергей", "Анисимович", "Кондрушин", residence="Дмитриевы Горы"),
@@ -84,7 +84,7 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
             "д. Дмитр. гора»; выбыл 6.7.43; графа призыва пуста. Жена — Мария Кондрушина, "
             "«по м. р.» (по месту рождения). Указатель относит документ к военнопленным: "
             "пленение не позднее 06.07.1943, лагерь — Австрия, Баден."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Павел", "Федорович", "Кузин", residence="Дмитриевы Горы"),
@@ -112,7 +112,7 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
             "Жена — Кузина Мария Николаевна, г. Меленки, ул. Кирова, д. 28. "
             "Корпус: венчание 1917, брак № 5 — «Павел Феодоров Кузин» с «Марией Николаевой "
             "Кекевой» (та же жена); восприемник 1917 № 21."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Александр", "Иванович", "Кикеев", residence="Дмитриевы Горы"),
@@ -137,7 +137,7 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
             "Картотека моряков (Архив ВМФ) — сержант, зсп ССБО, место рождения "
             "«Горьковская обл., Ляховский р-н, д. Дми. Горы». "
             "Корпус: метрика 11.03.1911 (МК 1911 № 16), отец Иоанн Димитриев Кекев."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Александр", "Иванович", "Кикеев", residence="Дмитриевы Горы"),
@@ -166,6 +166,6 @@ dmitrievy_gory_external_sources_1943 = external_source_records(
             "8 орудий; в боях 8–27.07.1943 восстановил под огнём противника 3 подбитых орудия. Домашний адрес в листе закрыт архивом. "
             "Связь с ДГ — через картотеку награждений (podvig-chelovek_kartoteka1503974298, место рождения «Ляховский р-н, Дм.-Горы»), "
             "где эта медаль значится; последующие наградные листы ссылаются на неё. Корпус: метрика 11.03.1911 (МК 1911 № 16), отец Иоанн Димитриев Кекев."
-        ),
+        ), reviewed=False,
     ),
 )

@@ -2,10 +2,10 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# ПМВ — gwar.mil.ru («Памяти героев Великой войны»), событие 1914 г. и карточка военнопленного без даты.
-# Внесены только люди, найденные в корпусе (реестр всех карточек села —
-# EXTERNAL_SOURCES.md и external_sources/pmv_gwar.tsv). Сканы сверены с указателем;
-# расхождения — в comment.
+# ai: ПМВ — gwar.mil.ru («Памяти героев Великой войны»), событие 1914 г. и карточка военнопленного без даты.
+# ai: Внесены только люди, найденные в корпусе (реестр всех карточек села —
+# ai: EXTERNAL_SOURCES.md и external_sources/pmv_gwar.tsv). Сканы сверены с указателем;
+# ai: расхождения — в comment.
 dmitrievy_gory_external_sources_1914 = external_source_records(
     "Дмитриевы Горы",
     wwi_record(
@@ -26,7 +26,7 @@ dmitrievy_gory_external_sources_1914 = external_source_records(
             "Корпус: Андрей Игнатиев Кекев / Земский — перепись 1897 (двор 4, 2 г., т. е. ~1895), жених 1913 № 15, отец 1915 № 69. "
             "⚠ Метрика Андрея, сына Игнатия Феодорова, 08.08.1894 (МК 1894 № 37) — младенец умер в том же году "
             "(погребение № 53); год 1895 на карточке указывает на младшего сына, названного тем же именем."
-        ),
+        ), reviewed=False,
     ),
     wwi_record(
         person("Андрей", "Дмитріевъ", "Кикевъ", residence="Дмитриевы Горы"),
@@ -47,7 +47,7 @@ dmitrievy_gory_external_sources_1914 = external_source_records(
             "опознан по полку и званию: тот же ст. унтер-офицер 324-го Клязьминского полка "
             "пропал без вести и в марте 1915 г. (см. 1915). "
             "Корпус: Андрей Димитриев Кекев — перепись 1897 (1882 г. р.), венчание 1900 № 26, отец в 1902 и 1908."
-        ),
+        ), reviewed=False,
     ),
     wwi_record(
         person("Игнатій", "Павловъ", "Козловъ", residence="Дмитриевы Горы", occupation="объездчик в казённом лесу"),
@@ -55,7 +55,7 @@ dmitrievy_gory_external_sources_1914 = external_source_records(
         rank="подпрапорщик",
         military_unit="218-й пехотный Горбатовский полк",
         marital_status=MARRIED,
-        age=36,  # → birth year derived: 1914 − 36 = 1878
+        age=36,  # ai: → birth year derived: 1914 − 36 = 1878
         casualty_reason="пулевая рана правого бедра с переломом",
         date=EventDate(1914, Month.NOVEMBER, 30),
         document_type=WwiDocumentType.WOUNDED_NOTICE,
@@ -71,6 +71,6 @@ dmitrievy_gory_external_sources_1914 = external_source_records(
             "живёт на родине; занятие — объездчик в казённом лесу; пулевая рана правого бедра с переломом 14/XI под Ловичем; "
             "принят 30 ноября 1914 г. из тылового распределительного эвакуационного пункта. "
             "Корпус: Игнатий Павлов Козлов — свидетель на венчании 1917 № 5."
-        ),
+        ), reviewed=False,
     ),
 )

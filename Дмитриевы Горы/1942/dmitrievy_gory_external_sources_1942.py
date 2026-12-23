@@ -2,8 +2,8 @@ from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_re
                           wwii_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# ВОВ — pamyat-naroda.ru, выбытие в 1942 г. Внесены только люди, найденные в корпусе
-# (реестр всех карточек села — EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+# ai: ВОВ — pamyat-naroda.ru, выбытие в 1942 г. Внесены только люди, найденные в корпусе
+# ai: (реестр всех карточек села — EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
 dmitrievy_gory_external_sources_1942 = external_source_records(
     "Дмитриевы Горы",
     wwii_record(
@@ -31,7 +31,7 @@ dmitrievy_gory_external_sources_1942 = external_source_records(
             "Корпус: метрика 01.03.1899 (МК 1899 № 12), отец Андрей Иоаннов Кекев, восприемник "
             "Симеон Иоаннов Кекев. Печатная Книга памяти Нижегородской обл. тоже пишет его "
             "жителем Выксунского р-на, с. Сноведь."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Василий", "Андреевич", "Кикеев", residence="Дмитриевы Горы"),
@@ -56,6 +56,6 @@ dmitrievy_gory_external_sources_1942 = external_source_records(
             "выбыл 18 февраля 1942 г. — «считаю возможным учесть пропавшим без вести в марте "
             "1942 года» (в первом документе — 13 февраля). Жена — Кикеева Мария Егоровна, "
             "с. Сноведь Выксунского р-на Горьковской обл."
-        ),
+        ), reviewed=False,
     ),
 )

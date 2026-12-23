@@ -2,10 +2,10 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# ПМВ — gwar.mil.ru («Памяти героев Великой войны»), событие 1916 г..
-# Внесены только люди, найденные в корпусе (реестр всех карточек села —
-# EXTERNAL_SOURCES.md и external_sources/pmv_gwar.tsv). Сканы сверены с указателем;
-# расхождения — в comment.
+# ai: ПМВ — gwar.mil.ru («Памяти героев Великой войны»), событие 1916 г..
+# ai: Внесены только люди, найденные в корпусе (реестр всех карточек села —
+# ai: EXTERNAL_SOURCES.md и external_sources/pmv_gwar.tsv). Сканы сверены с указателем;
+# ai: расхождения — в comment.
 dmitrievy_gory_external_sources_1916 = external_source_records(
     "Дмитриевы Горы",
     wwi_record(
@@ -26,7 +26,7 @@ dmitrievy_gory_external_sources_1916 = external_source_records(
         comment=(
             "В списке: «Дмитріевогор. и села». "
             "Корпус: метрика 15.08.1888 (МК 1888 № 53), отец Василий Авксентьев Кузин."
-        ),
+        ), reviewed=False,
     ),
     wwi_record(
         person("Василій", "Андреевъ", "Кокеевъ", residence="Дмитриевы Горы"),
@@ -45,6 +45,6 @@ dmitrievy_gory_external_sources_1916 = external_source_records(
         comment=(
             "В списке волость — Дмитрогорская, селение не названо. "
             "Корпус: Василий Андреев Кекев — метрика 23.12.1889 (МК 1889 № 102), восприемник 1906, жених 1912 № 4."
-        ),
+        ), reviewed=False,
     ),
 )

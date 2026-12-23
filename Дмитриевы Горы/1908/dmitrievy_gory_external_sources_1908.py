@@ -1,17 +1,17 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 from verso.ru.dsl.statuses import PEASANT_MALE
 
-# Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
-# Внесены только люди, найденные в корпусе (реестр всех записей села —
-# EXTERNAL_SOURCES.md и external_sources/sudimost_vss.tsv).
-# Кикѣевъ Семенъ Ивановъ, 27 л. (~1881 г. р.) — Симеон Иоаннов Кекев корпуса,
-# восприемник в МК 1894 № 40 и 1899 № 12; сведён с записью 1899 г. (решение владельца
-# 25.09.2026, кластер semen_ivanovich_kekev_1899).
+# ai: Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
+# ai: Внесены только люди, найденные в корпусе (реестр всех записей села —
+# ai: EXTERNAL_SOURCES.md и external_sources/sudimost_vss.tsv).
+# ai: Кикѣевъ Семенъ Ивановъ, 27 л. (~1881 г. р.) — Симеон Иоаннов Кекев корпуса,
+# ai: восприемник в МК 1894 № 40 и 1899 № 12; сведён с записью 1899 г. (решение владельца
+# ai: 25.09.2026, кластер semen_ivanovich_kekev_1899).
 dmitrievy_gory_external_sources_1908 = external_source_records(
     "Дмитриевы Горы",
     criminal_record(
         person("Семенъ", "Ивановъ", "Кикѣевъ", status=PEASANT_MALE, residence="Дмитриевы Горы"),
-        age=27,  # → birth year derived: 1908 − 27 = 1881
+        age=27,  # ai: → birth year derived: 1908 − 27 = 1881
         record_number=9281,
         date=EventDate(1908, Month.OCTOBER, 24),
         page="331",

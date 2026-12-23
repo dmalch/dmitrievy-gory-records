@@ -1,9 +1,9 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person,
                           wwii_record)
 
-# ВОВ — pamyat-naroda.ru, награждение 1945 г. (приказ + наградной лист, ЦАМО ф. 33).
-# Внесены только люди, найденные в корпусе (реестр — EXTERNAL_SOURCES.md и
-# external_sources/vov_pamyat.tsv).
+# ai: ВОВ — pamyat-naroda.ru, награждение 1945 г. (приказ + наградной лист, ЦАМО ф. 33).
+# ai: Внесены только люди, найденные в корпусе (реестр — EXTERNAL_SOURCES.md и
+# ai: external_sources/vov_pamyat.tsv).
 dmitrievy_gory_external_sources_1945 = external_source_records(
     "Дмитриевы Горы",
     wwii_record(
@@ -32,6 +32,6 @@ dmitrievy_gory_external_sources_1945 = external_source_records(
             "1941 г.; призван Выксунским РВК Горьковской обл.; ранее награждён орденом «Красная Звезда» 5.8.44 и медалью «За боевые заслуги» "
             "14.8.43. Подвиг: особенно отличился в районе Лебштадта и Лихтенталя, где под сильным артогнём вместе с орудийными мастерами "
             "устранил повреждения 2 орудий. Домашний адрес закрыт архивом. Корпус: метрика 11.03.1911 (МК 1911 № 16), отец Иоанн Димитриев Кекев."
-        ),
+        ), reviewed=False,
     ),
 )
