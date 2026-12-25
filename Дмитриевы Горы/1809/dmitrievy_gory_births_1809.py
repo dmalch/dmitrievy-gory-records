@@ -184,7 +184,7 @@ dmitrievy_gory_births_1809 = birth_records(
                              child=person("Силвестръ"),
                              father=person("Семіонъ", "Васильевъ"),
                              mother=person("Ксенія", "Кондратьева"),
-                             god_parent1=person("Настасья", "Иванова", status="крестьянская дочь девка вотчины г-на Баташева")),
+                             god_parent1=person("Настасья", "Иванова", status="крестьянская дочь девка вотчины г-на Баташева", gender=Gender.FEMALE)),
                        ),
           ),
     defaults=DEFAULTS,

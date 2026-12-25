@@ -42,7 +42,7 @@ dmitrievy_gory_births_1797 = birth_records(
                        birth(32, Gender.FEMALE, 4, 10,
                              child=person("Варвара"),
                              father=person("Семенъ", "Васильевъ"),
-                             god_parent1=person("Татьяна", "Васильева", status="крестьянская женка вотчины г-на Баташева")),
+                             god_parent1=person("Татьяна", "Васильева", status="крестьянская женка вотчины г-на Баташева", gender=Gender.FEMALE)),
                        ),
           ),
     defaults=DEFAULTS,

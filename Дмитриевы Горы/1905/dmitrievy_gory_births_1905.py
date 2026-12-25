@@ -79,7 +79,7 @@ dmitrievy_gory_births_1905 = birth_records(
                              father=person("Сильвестръ", "Алексіевъ", last_name_orig="Кекевъ"),
                              mother=person("Евдокія", "Ипатіева", status=PEASANT_WIFE),
                              god_parent1=person("Григорій", "Алексіевъ", last_name_orig="Кекевъ", status=PEASANT_SON),
-                             god_parent3=person("Наталія", "Елеазарова", last_name_orig="Гуленкина", status=PEASANT_MAIDEN),
+                             god_parent3=person("Наталія", "Елеазарова", last_name_orig="Гуленкина", status=PEASANT_MAIDEN, gender=Gender.FEMALE),
                              comment="сестра-близнец записи № м5"),
                        ),
           ),
