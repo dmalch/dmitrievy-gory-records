@@ -171,7 +171,8 @@ census = census_records(
     # ai: Дмитріевой (47, умре 1780) и Григорей, Ѳедора, Ирина Андреевы — конец предыдущей семьи
     # ai: (начинается на л. 859об), в DSL не заведены. Ниже — «вдова Веселиса Иванова дочь 68, умре
     # ai: 1770», связь с этой семьёй сказкой не сказана; не заведена.
-    # ai: Прочитано 21.12.2026 по кадру при 2×, вычитки не было.
+    # ai: Прочитано 21.12.2026 по кадру при 2×. Вычитано владельцем на странице 25.12.2026: дочь —
+    # ai: Ѳедосья (прежде прочитана «Ѳедора»), младший сын — Устинъ (прежде «Устинія»).
     *page("860",
           household(None,
                     member(1, person("Катерина", "Маркова", comment="старинная того села"),
@@ -180,19 +181,19 @@ census = census_records(
                            age=27, previous_age=8),
                     member(3, person("Ульяна"), CensusRole.DAUGHTER, ref_member=1, previous_age=10,
                            departure_reason="выдана в замужество того же села"),
-                    member(4, person("Ѳедора"), CensusRole.DAUGHTER, ref_member=1, previous_age=6,
+                    member(4, person("Ѳедосья"), CensusRole.DAUGHTER, ref_member=1, previous_age=6,
                            departure_reason="выдана в замужество того же села"),
                     member(5, person("Агафья", "Маркова", comment="старинная того села"), CensusRole.WIFE,
                            ref_member=2, age=33),
                     member(6, person("Ефремъ"), CensusRole.SON, ref_member=2, age=6,
                            comment="рождён после ревизии 1763 г."),
-                    # ai: «3» стоит в МУЖСКОЙ графе «нынѣ», а слово читается «Устинія»; ИР 1785 г. пишет её
-                    # ai: среди женщин («Устинія 2»). Записана дочерью; возраст — как в графе
-                    member(7, person("Устинія"), CensusRole.DAUGHTER, ref_member=2, age=3,
-                           comment="рождена после ревизии 1763 г.; возраст стоит в мужской графе"),
+                    # ai: «Устинъ» — лист вычитки spornye-mesta, 25.12.2026 (прежде «Устинія»): «3» стоит в мужской
+                    # ai: графе «нынѣ», «дочь» написано только в следующей строке, у Варвары. В ИР 1785 г. у этой
+                    # ai: семьи «Устинія 2» среди женщин: один это ребёнок или двое, не доказано; не сводить
+                    member(7, person("Устинъ"), CensusRole.SON, ref_member=2, age=3,
+                           comment="рожден после ревизии 1763 г."),
                     member(8, person("Варвара"), CensusRole.DAUGHTER, ref_member=2, age=1),
-                    tag="b",
-                    reviewed=False),
+                    tag="b"),
           ),
     record_day=18,
     record_month=Month.JUNE,

@@ -82,10 +82,10 @@ census = census_records(
           # ai: 🏆 **СЕМЬЯ АКСИНЬИ ЛЕОНТЬЕВОЙ** (Нижняя Верея, линия Гусевых: жена Ипполита Ефимова,
           # ai: венч. 4.02.1819, «деревни Коннова», ГАВО 556-106-390 л. 94об). Тот же двор в ИР 1815 г. —
           # ai: № 124, где та же деревня написана «Коннова»: Конново книг Степанькова = Кононово прихода
-          # ai: Дмитриевых Гор. Возрасты двух росписей сходятся у всех (+4…+5 за пять лет).
+          # ai: Дмитриевых Гор. Возрасты двух росписей сходятся (+4…+5 за пять лет, у Ѳеклы +9).
           # ai: Двор продолжается на л. 487 (вдова Ирина Власова с сыном) — до двора 136.
-          # ai: reviewed=False: прочитано 21.12.2026 сессией ИИ (свип при 0.3×, имена при 1×, цифры при 3×),
-          # ai: ждёт вычитки владельцем.
+          # ai: Прочитано 21.12.2026 сессией ИИ (свип при 0.3×, имена при 1×, цифры при 3×); вычитано
+          # ai: владельцем на странице 25.12.2026.
           household("135",
                     member(1, person("Леонтій", "Семіоновъ", status=KAZENNYJ_PEASANT_MALE, residence="Кононово"),
                            CensusRole.HEAD, age=42),
@@ -118,8 +118,7 @@ census = census_records(
                     member(11, person("Ирина", "Власова", status=KAZENNYJ_PEASANT_FEMALE, residence="Кононово"),
                            CensusRole.LODGER, ref_member=1, age=47, marital_status=WIDOW),
                     member(12, person("Василій", status=KAZENNYJ_PEASANT_MALE, residence="Кононово"),
-                           CensusRole.SON, ref_member=11, age=18),
-                    reviewed=False),
+                           CensusRole.SON, ref_member=11, age=18)),
           ),
     defaults=RecordDefaults(residence="Дмитриевы Горы", status_male=BATASHEV_PEASANT,
                             status_female=BATASHEV_PEASANT_FEMALE),

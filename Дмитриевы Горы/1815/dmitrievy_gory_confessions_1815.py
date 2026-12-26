@@ -70,10 +70,10 @@ census = census_records(
           # ai: (венчанія 1819, 1821, 1830); в ИР 1810 г. тот же раздел — «деревни Кононова». ⇒ Конново
           # ai: невест Нижней Вереи = Кононово прихода Дмитриевых Гор. Раздел — с двора 124 до итога.
           # ai: 🏆 **СЕМЬЯ АКСИНЬИ ЛЕОНТЬЕВОЙ** (НВ, линия Гусевых: жена Ипполита Ефимова, венч. 4.02.1819,
-          # ai: ГАВО 556-106-390 л. 94об). Тот же двор — ИР 1810 г. № 135 (с братом Леонтія Миной); все
-          # ai: возрасты +4…+5 к 1810 г. Мины с женой в этом дворе уже нет.
-          # ai: reviewed=False: прочитано 21.12.2026 сессией ИИ (свип при 0.3×, имена при 1×, цифры при 3×),
-          # ai: ждёт вычитки владельцем.
+          # ai: ГАВО 556-106-390 л. 94об). Тот же двор — ИР 1810 г. № 135 (с братом Леонтія Миной);
+          # ai: возрасты +4…+5 к 1810 г., у Ѳеклы +9. Мины с женой в этом дворе уже нет.
+          # ai: Прочитано 21.12.2026 сессией ИИ (свип при 0.3×, имена при 1×, цифры при 3×); вычитано
+          # ai: владельцем на странице 25.12.2026.
           household("124",
                     member(1, person("Леонтій", "Семіоновъ", status=KAZENNYJ_PEASANT_MALE, residence="Кононово"),
                            CensusRole.HEAD, age=46),
@@ -99,8 +99,7 @@ census = census_records(
                     member(9, person("Ирина", "Власова", status=KAZENNYJ_PEASANT_FEMALE, residence="Кононово"),
                            CensusRole.LODGER, ref_member=1, age=52, marital_status=WIDOW),
                     member(10, person("Настасья", "Сергѣева", status=SOLDIER_WIFE, residence="Кононово"),
-                           CensusRole.DAUGHTER, ref_member=9, age=21, comment="«солдатка»"),
-                    reviewed=False),
+                           CensusRole.DAUGHTER, ref_member=9, age=21)),
           ),
     defaults=RecordDefaults(residence="Дмитриевы Горы", status_male=BATASHEV_PEASANT,
                             status_female=BATASHEV_PEASANT_FEMALE),

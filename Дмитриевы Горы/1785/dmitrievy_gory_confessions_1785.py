@@ -56,29 +56,28 @@ census = census_records(
     # ai: Савельевым и его сыном Ефремомъ: Ефремъ Дмитріевъ РС-8 1834 г. (семья 48), дед Ксении
     # ai: Емельяновны. Записан 21.12.2026 после двора 51, чтобы ключи союзов не сдвинулись.
     # ai: Та же семья — РС-4 1782 г., л. 860 (Катерина Маркова 49, Дмитрей 27, Агафья 33, Ефремъ 6,
-    # ai: Устинія 3). Роспись старит всех: Екатерине 63 против 52, Дмитрею 36 против 30.
+    # ai: Устинъ 3 — там сын, вычитка 25.12.2026; с Устиніей не сведён). Роспись старит двоих:
+    # ai: Екатерине 63 против 52, Дмитрею 36 против 30.
     # ai: ⚠ В верхних строках двора цифры стоят на строку НИЖЕ имени (как в дворе 51): «6» в мужской
     # ai: графе — против Устиніи, «2» в женской — против Григорея. Разложены по этому правилу; с
     # ai: «у него племянника» цифры встают вровень с именами.
-    # ai: ⚠ «Ипатовъ» и «Ѳаддѣева» прочитаны неуверенно (при 2×). Чей он племянник, роспись не
-    # ai: говорит («у него» — у Дмитрея); родство не приписано.
-    # ai: Прочитано 21.12.2026, вычитки не было.
+    # ai: Григорей записан «у него племянникъ». Чей он племянник, роспись не говорит («у него» — у
+    # ai: Дмитрея); родство не приписано.
+    # ai: Прочитано 21.12.2026. Вычитано владельцем на странице 25.12.2026: отчества племянника и его
+    # ai: жены — Никоновъ и Фадеѣва (первое чтение, «Ипатовъ» и «Ѳаддѣева», было неуверенным).
     *page("171",
           household("65",
-                    member(1, person("Екатерина", "Маркова", status=PEASANT_FEMALE), CensusRole.HEAD, age=63,
+                    member(1, person("Екатеріна", "Маркова", status=PEASANT_FEMALE), CensusRole.HEAD, age=63,
                            marital_status=WIDOW),
-                    member(2, person("Дмитрей", "Савельевъ", status=PEASANT_MALE), CensusRole.SON, ref_member=1, age=36),
+                    member(2, person("Дмитрей", "Савелевъ", status=PEASANT_MALE), CensusRole.SON, ref_member=1, age=36),
                     member(3, person("Агафія", "Маркова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=2, age=36),
                     member(4, person("Ефремъ", status=PEASANT_SON), CensusRole.SON, ref_member=2, age=6),
                     member(5, person("Устинія", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=2, age=2),
-                    member(6, person("Григорей", "Ипатовъ", status=PEASANT_MALE), CensusRole.NEPHEW, ref_member=2, age=46,
-                           comment="«у него племянникъ»; отчество прочитано неуверенно"),
-                    member(7, person("Евдокія", "Ѳаддѣева", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=6, age=46,
-                           comment="отчество прочитано неуверенно"),
-                    member(8, person("Тимоѳей", status=PEASANT_SON), CensusRole.SON, ref_member=6, age=26),
-                    member(9, person("Прасковья", "Григорьева", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=8, age=26),
-                    member(10, person("Евдокія", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=8, age=10),
-                    reviewed=False),
+                    member(6, person("Григорей", "Никоновъ", status=PEASANT_MALE), CensusRole.NEPHEW, ref_member=2, age=46),
+                    member(7, person("Евдокея", "Фадеѣва", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=6, age=46),
+                    member(8, person("Тимофей", status=PEASANT_SON), CensusRole.SON, ref_member=6, age=26),
+                    member(9, person("Праскевія", "Григорева", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=8, age=26),
+                    member(10, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=8, age=10)),
           ),
     defaults=RecordDefaults(residence="Дмитриевы Горы"),
     **CONFESSION_LIST,
