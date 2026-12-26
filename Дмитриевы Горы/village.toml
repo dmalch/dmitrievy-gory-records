@@ -13,3 +13,7 @@ r1_tags = true
 
 [site]   # страницы людей на сайте села: год публикации, от него считается граница возможно живущих
 published = 2026
+
+[site.moved]   # старый адрес страницы ведёт на новый
+"ekaterina_vasilevna_zalepina" = "ekaterina_vasilevna_zaletina"
+"marija_fedorovna_kekeva" = "marija_fedorovna_orehova"

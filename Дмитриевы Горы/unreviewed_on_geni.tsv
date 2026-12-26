@@ -5,8 +5,6 @@
 # Изменённая без вычитки запись остаётся на Geni, только если её строку перепривязать
 # (`make review-ratchet-rebind`): тот же вызов, номер, пол и лист, строка на строку.
 # файл	отпечаток	запись
-1858/dmitrievy_gory_census_1858_soldiers.py	fe3b4d39c6f9655c	household 1, л. 524об-525
-1858/dmitrievy_gory_census_1858_soldiers.py	dc9875dd60c42f98	household 2, л. 525аоб
 1914/dmitrievy_gory_external_sources_1914.py	44195e906b660bc8	wwi_record https://gwar.mil.ru/heroes/chelovek_plen30350486/
 1914/dmitrievy_gory_external_sources_1914.py	c7b19a8cd66390d7	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie13687918/
 1914/dmitrievy_gory_external_sources_1914.py	23adbc371779a934	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital20884741/

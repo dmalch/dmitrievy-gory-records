@@ -35,8 +35,13 @@ person("aleksandr_antonovich",
        mention("r1:Дмитриевы Горы/556-106-511/1829/birth/f26/father", "aleksandr_antonovich"))
 
 # ai: Отец Катерины (рождение 1876, женская № 68): это та же чета, что венчана в 1869 году (№ 22) и
-# ai: крестила Василия в 1873-м.
+# ai: крестила Василия в 1873-м. В росписи 1855 года (двор 15) — Алексей, 3 года 7 месяцев, сын
+# ai: Степана Меркурьева: жениху 3.10.1869 было 17 лет 8 месяцев, оба возраста ведут примерно к 1852
+# ai: году, а Василия крестила Авдотья Меркурьева — так же звали сестру Степана. В ревизии 1858 года
+# ai: Алексея и его матери в этой семье нет: он мог перейти в другой двор или умереть до неё. Поэтому
+# ai: тождество лишь вероятное, принято по решению составителя.
 person("aleksej_stepanovich",
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/15/member86", "aleksej_stepanovich"),
        mention("r1:Дмитриевы Горы/590-5-34/1869/marriage/22/groom", "aleksej_stepanovich"),
        mention("r1:Дмитриевы Горы/590-12-195/1873/birth/m1/father", "aleksej_stepanovich"),
        mention("r1:Дмитриевы Горы/590-12-195/1876/birth/f68/father", "aleksej_stepanovich"))
@@ -60,7 +65,8 @@ person("anastasija_semenovna",
 
 person("anisja_petrovna",
        mention("r1:Дмитриевы Горы/556-106-599/1836/marriage/20/bride", "anisja_petrovna"),
-       mention("r1:Дмитриевы Горы/556-106-634/1839/birth/f31/mother", "anisja_petrovna"))
+       mention("r1:Дмитриевы Горы/556-106-634/1839/birth/f31/mother", "anisja_petrovna"),
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/45/member276", "anisja_petrovna"))
 
 # ai: Дочь Антона Фёдорова и Елены Васильевой, родилась 13.12.1812 (№ 70), жена Тимофея Андреева.
 # ai: Узнана по родне среди крёстных: девицей она восприемница у дяди Фоки в 1827 и 1829 годах
@@ -151,6 +157,7 @@ person("feodora_ivanovna",
        mention("r1:Дмитриевы Горы/556-106-524/1830/birth/f22/mother", "feodora_ivanovna"))
 
 person("feodora_karpovna",
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/45/member279", "feodora_karpovna"),
        mention("r1:Дмитриевы Горы/590-5-34/1869/marriage/22/bride", "feodora_karpovna"),
        mention("r1:Дмитриевы Горы/590-12-195/1873/birth/m1/mother", "feodora_karpovna"),
        mention("r1:Дмитриевы Горы/590-12-195/1876/birth/f68/mother", "feodora_karpovna"))
@@ -334,7 +341,8 @@ person("juliana_denisovna",
 
 person("karp_pavlovich",
        mention("r1:Дмитриевы Горы/556-106-599/1836/marriage/20/groom", "karp_pavlovich"),
-       mention("r1:Дмитриевы Горы/556-106-634/1839/birth/f31/father", "karp_pavlovich"))
+       mention("r1:Дмитриевы Горы/556-106-634/1839/birth/f31/father", "karp_pavlovich"),
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/45/member186", "karp_pavlovich"))
 
 person("konon_vasilevich",
        mention("r1:Дмитриевы Горы/556-106-416/1821/marriage/20/groom", "konon_vasilevich"),
@@ -825,7 +833,10 @@ person("foka_semenovich_1859",
 
 # ai: Одна женщина в двух браках: 20.04.1859 (№ 9), восемнадцати лет, выдана за Данила Александрова,
 # ai: а 15.04.1873 (№ 4) «вдова, вторым браком», 32 лет. Данил погребён в 1872 году.
+# ai: В росписи 1855 года (двор 15) ей 14½ лет, при отце Меркурии и брате Николае; они же, «Меркурій
+# ai: Савельевъ» и «Николай Меркурьевъ», поручились за неё в 1859-м.
 person("evdokija_merkurievna",
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/15/member169", "evdokija_merkurievna"),
        mention("r1:Дмитриевы Горы/590-5-4/1859/marriage/9/bride", "evdokija_merkurievna"),
        mention("r1:Дмитриевы Горы/590-12-195/1871/birth/f75/mother", "evdokija_merkurievna"),
        mention("r1:Дмитриевы Горы/590-12-195/1873/marriage/4/bride", "evdokija_merkurievna"),
@@ -1309,6 +1320,7 @@ person("ivan_florovich_1851",
 # ai: крестила у Ксении и Алексея Фокина: в 1872 году (мужская № 1) вместе с братом Иваном, в 1877-м
 # ai: (мужская № 27) и 1878-м (мужская № 39), уже вдовой, — с Василием Флоровым.
 person("anna_emeljanovna_1844",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member12", "anna_emeljanovna"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member13", "anna_emeljanovna"),
        mention("r1:Дмитриевы Горы/590-5-45/1872/birth/m1/godmother", "anna_emeljanovna"),
        mention("r1:Дмитриевы Горы/590-12-195/1877/birth/m27/godmother", "anna_emeljanovna"),
@@ -1540,6 +1552,7 @@ person("efrem_dmitrievich_1776",
        mention("r1:Дмитриевы Горы/556-109-6/1785/household/65/member4", "efrem_dmitrievich"),
        mention("r1:Дмитриевы Горы/556-106-145/1798/birth/m6/father", "efrem_dmitrievich"),
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member1", "efrem_dmitrievich"),
+       implied("r1:Дмитриевы Горы/301-5-629/1850/household/44", "head", "timofej_efremovich"),
        implied("r1:Дмитриевы Горы/301-5-784/1858/household/41", "head", "iosif_efremovich"))
 
 # ai: Старший сын Ефрема Дмитриева, родился 21.02.1798 (№ 6), умер в 1844 году; отец Трофима, Якова
@@ -1548,6 +1561,7 @@ person("efrem_dmitrievich_1776",
 person("timofej_efremovich_1798",
        mention("r1:Дмитриевы Горы/556-106-145/1798/birth/m6/child", "timofej_efremovich"),
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member2", "timofej_efremovich"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member1", "timofej_efremovich"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member-1", "timofej"))
 
 # ai: Из Кононова. В росписях 1810 и 1815 годов это один и тот же двор, но во второй уже нет брата
@@ -1593,10 +1607,12 @@ person("irina_vlasovna_1763",
 
 person("trofim_timofeevich_1829",
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member3", "trofim_timofeevich"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member2", "trofim_timofeevich"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member7", "trofim_timofeevich"))
 
 person("jakov_timofeevich_1833",
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member4", "jakov_timofeevich"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member3", "jakov_timofeevich"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member8", "jakov_timofeevich"))
 
 # ai: Жена Тимофея: Настасья, 34 лет, в ревизии 1834 года, и Наталья Иванова, 57 лет, сноха Осипа
@@ -1604,6 +1620,7 @@ person("jakov_timofeevich_1833",
 # ai: зовёт её Настасьей.
 person("nastasja_ivanovna_1800",
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member8", "anastasija"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member5", "anastasija_ivanovna"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member11", "natalja_ivanovna"),
        name=Name(aliases=["Наталья"]))
 
@@ -1611,23 +1628,105 @@ person("nastasja_ivanovna_1800",
 # ai: Трофимом и Яковом.
 person("iosif_efremovich_1815",
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member6", "iosif_efremovich"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member6", "iosif_efremovich"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member1", "iosif_efremovich"))
 
 # ai: Сын Ефрема Дмитриева, родился около 1811 года; жених 15.02.1826 (№ 8), в 1828 году отдан в
 # ai: рекруты. Жена Матрёна Михайлова в 1858 году «солдатка» в доме его брата Осипа.
 person("emeljan_efremovich_1811",
        mention("r1:Дмитриевы Горы/301-5-485/1834/household/48/member5", "emeljan_efremovich"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member-1", "emeljan"),
        mention("r1:Дмитриевы Горы/556-106-476/1826/marriage/8/groom", "emeljan_efremovich"))
 
 person("matrona_mihajlovna_1808",
        mention("r1:Дмитриевы Горы/556-106-476/1826/marriage/8/bride", "matrona_mihajlovna"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member12", "matrona_mihajlovna"),
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member-2", "matrona_mihajlovna"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member12", "matrona_mihajlovna"))
 
 # ai: Сын Михаила Андреева; жена Акилина Родионова, сын Абрам (рождение 1820 № 56).
 person("nikifor_mihajlovich_1800",
        mention("r1:Дмитриевы Горы/556-106-405/1820/birth/m56/father", "nikifor_mihajlovich"),
-       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member2", "nikifor_mihajlovich"))
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member2", "nikifor_mihajlovich"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member2", "nikifor_mihajlovich"))
 
 person("akilina_rodionovna_1804",
        mention("r1:Дмитриевы Горы/556-106-405/1820/birth/m56/mother", "akilina_rodionovna"),
-       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member10", "akilina"))
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member10", "akilina"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member6", "akilina_irodionovna"),
+       name=Name(aliases=["Иродионовна"]))
+
+# ai: Отец Никифора, Максима, Ивана, Родиона, Матрёны, Варвары, Марфы и Натальи; в росписи 1838 года
+# ai: (двор 2) вдовец.
+person("mihail_andreevich_1781",
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member1", "mihail_andreevich"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member1", "mihail_andreevich"))
+
+# ai: Сын Михаила Андреева; жена Лукерья Федотова.
+person("ivan_mihajlovich_1805",
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member4", "ivan_mihajlovich"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member3", "ivan_mihajlovich"))
+
+# ai: Жена Ивана Михайлова.
+person("glikerija_fedotovna_1806",
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member14", "glikerija"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member8", "glikerija_fedotovna"))
+
+# ai: Сын Михаила Андреева, «Родионъ» в ревизии 1834 года и «Иродіонъ» в росписи 1838-го; венчан
+# ai: 31.01.1837 (№ 4) с Екатериной Ефимовой.
+person("irodion_mihajlovich_1819",
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member5", "rodion_mihajlovich"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member4", "irodion_mihajlovich"))
+
+# ai: Дочь Михаила Андреева.
+person("marfa_mihajlovna_1821",
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member8", "marfa_mihajlovna"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member5", "marfa_mihajlovna"))
+
+# ai: Дочь Никифора Михайлова: 1 год в ревизии 1834 года и 9 лет в росписи 1838-го, где ждали бы 4–5.
+# ai: Возраст подошёл бы её сестре Екатерине (4 года в 1834-м), которой в росписи нет; сведено по имени.
+person("pelageja_nikiforovna_1833",
+       mention("r1:Дмитриевы Горы/301-5-485/1834/household/8/member13", "pelageja_nikiforovna"),
+       mention("r1:Дмитриевы Горы/556-107-246/1838/household/2/member7", "pelageja_nikiforovna"))
+
+# ai: Жена Осипа Ефремова.
+person("praskovja_vasilevna_1815",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member7", "praskovja_vasilevna"),
+       mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member2", "praskovja_vasilevna"))
+
+# ai: Сын Осипа Ефремова.
+person("dmitrij_iosifovich_1839",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member8", "dmitrij_iosifovich"),
+       mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member3", "dmitrij_iosifovich"))
+
+# ai: Сын Осипа Ефремова; умер в 1857 году.
+person("nikon_iosifovich_1850",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member9", "nikon_iosifovich"),
+       mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member4", "nikon_iosifovich"))
+
+# ai: Дочь Осипа Ефремова.
+person("anna_iosifovna_1841",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member10", "anna_iosifovna"),
+       mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member6", "anna_iosifovna"))
+
+# ai: Сын Тимофея Ефремова; в ревизии 1858 года — при дяде Осипе.
+person("efim_timofeevich_1838",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member4", "efim_timofeevich"),
+       mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member10", "efim_timofeevich"))
+
+# ai: Дочь Карпа Павлова и Анисьи Петровой.
+person("matrona_karpovna_1839",
+       mention("r1:Дмитриевы Горы/556-106-634/1839/birth/f31/child", "matrona_karpovna"),
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/45/member278", "matrona_karpovna"))
+
+# ai: Отец Евдокии и Николая; поручитель по дочери 20.04.1859 (№ 9). Отчество писано по-разному:
+# ai: «Савельевъ» в 1859 году, а в росписи 1855-го (двор 15) отец его — Савва.
+person("merkurij_savelevich_1805",
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/15/member82", "merkurij_savvich"),
+       mention("r1:Дмитриевы Горы/590-5-4/1859/marriage/9/witness3", "merkurij_savelevich"),
+       name=Name(patronymic="Савельевич", aliases=["Саввич"]))
+
+# ai: Сын Меркурия, брат Евдокии; поручитель по сестре 20.04.1859 (№ 9).
+person("nikolaj_merkurievich_1837",
+       mention("r1:Дмитриевы Горы/556-111-681/1855/household/15/member85", "nikolaj_merkurievich"),
+       mention("r1:Дмитриевы Горы/590-5-4/1859/marriage/9/witness4", "nikolaj_merkurievich"))

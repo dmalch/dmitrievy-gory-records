@@ -26,7 +26,7 @@ from verso.ru.dsl.statuses import (PEASANT_DAUGHTER, PEASANT_FEMALE, PEASANT_MAL
 # ai: ⚠ «Евдокея 14» не сходится со сказкой 1782 г. (там Евдокея 3, Дарья 10): возможно, это
 # ai: Дарья под другим именем или ошибка росписи — не сведено.
 # ai: Нумерация граф в ИР — по полу отдельно (мужчины 263–266, женщины 264–270), поэтому номера
-# ai: членов двора здесь — сквозной счёт, а не номера граф (`rules/extraction-confessions.md`).
+# ai: членов двора здесь — сквозной счёт, а номера граф — в `source_number=` (вычитаны 26.12.2026).
 # ai:
 # ai: Вычитано в Verso 29.10.2026 (прочитано 28.10.2026 по кадру 330 при ~1.6×).
 
@@ -35,18 +35,18 @@ census = census_records(
     *page("170",
           household("51",
                     member(1, person("Матрена", "Савинова", status=PEASANT_FEMALE), CensusRole.HEAD, age=66,
-                           marital_status=WIDOW),
-                    member(2, person("Григорей", "Симіоновъ", status=PEASANT_MALE), CensusRole.SON, ref_member=1, age=20),
-                    member(3, person("Прасковія", "Іванова", status=PEASANT_FEMALE), CensusRole.WIFE, ref_member=2, age=19),
-                    member(4, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=2, age="полгода"),
+                           marital_status=WIDOW, source_number=264),
+                    member(2, person("Григорей", "Симіоновъ", status=PEASANT_MALE), CensusRole.SON, ref_member=1, age=20, source_number=263),
+                    member(3, person("Прасковія", "Іванова", status=PEASANT_FEMALE), CensusRole.WIFE, ref_member=2, age=19, source_number=265),
+                    member(4, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=2, age="полгода", source_number=266),
                     member(5, person("Марфа", "Гаврілова", status=PEASANT_FEMALE), CensusRole.DAUGHTER_IN_LAW, ref_member=1, age=41,
-                           marital_status=WIDOW, comment="«у нея сноха вдова»; жена Харитона Петрова по сказке 1782 г."),
-                    member(6, person("Федоръ", status=PEASANT_MALE), CensusRole.SON, ref_member=5, age=26),
-                    member(7, person("Василей", status=PEASANT_MALE), CensusRole.SON, ref_member=5, age=20),
-                    member(8, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=5, age=14),
-                    member(9, person("Феодора", "Антонова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=6, age=26),
-                    member(10, person("Григорей", status=PEASANT_SON), CensusRole.SON, ref_member=6, age=6),
-                    member(11, person("Ѯенія", "Никифорова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=7, age=18),
+                           marital_status=WIDOW, comment="«у нея сноха вдова»; жена Харитона Петрова по сказке 1782 г.", source_number=267),
+                    member(6, person("Федоръ", status=PEASANT_MALE), CensusRole.SON, ref_member=5, age=26, source_number=264),
+                    member(7, person("Василей", status=PEASANT_MALE), CensusRole.SON, ref_member=5, age=20, source_number=265),
+                    member(8, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=5, age=14, source_number=268),
+                    member(9, person("Феодора", "Антонова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=6, age=26, source_number=269),
+                    member(10, person("Григорей", status=PEASANT_SON), CensusRole.SON, ref_member=6, age=6, source_number=266),
+                    member(11, person("Ѯенія", "Никифорова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=7, age=18, source_number=270),
                     # ai: В росписи его нет — умер между июнем 1782 и 1785 г.; восстановлен по «сноха вдова
                     # ai: Марфа Гаврілова» и сказке 1782 г., где она — жена Харитона Петрова
                     member(12, person("Харитонъ", "Петровъ"), None, ref_member=5, spouse_member=5, hidden=True),
@@ -68,16 +68,16 @@ census = census_records(
     *page("171",
           household("65",
                     member(1, person("Екатеріна", "Маркова", status=PEASANT_FEMALE), CensusRole.HEAD, age=63,
-                           marital_status=WIDOW),
-                    member(2, person("Дмитрей", "Савелевъ", status=PEASANT_MALE), CensusRole.SON, ref_member=1, age=36),
-                    member(3, person("Агафія", "Маркова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=2, age=36),
-                    member(4, person("Ефремъ", status=PEASANT_SON), CensusRole.SON, ref_member=2, age=6),
-                    member(5, person("Устинія", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=2, age=2),
-                    member(6, person("Григорей", "Никоновъ", status=PEASANT_MALE), CensusRole.NEPHEW, ref_member=2, age=46),
-                    member(7, person("Евдокея", "Фадеѣва", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=6, age=46),
-                    member(8, person("Тимофей", status=PEASANT_SON), CensusRole.SON, ref_member=6, age=26),
-                    member(9, person("Праскевія", "Григорева", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=8, age=26),
-                    member(10, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=8, age=10)),
+                           marital_status=WIDOW, source_number=336),
+                    member(2, person("Дмитрей", "Савелевъ", status=PEASANT_MALE), CensusRole.SON, ref_member=1, age=36, source_number=344),
+                    member(3, person("Агафія", "Маркова", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=2, age=36, source_number=337),
+                    member(4, person("Ефремъ", status=PEASANT_SON), CensusRole.SON, ref_member=2, age=6, source_number=345),
+                    member(5, person("Устинія", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=2, age=2, source_number=338),
+                    member(6, person("Григорей", "Никоновъ", status=PEASANT_MALE), CensusRole.NEPHEW, ref_member=2, age=46, source_number=346),
+                    member(7, person("Евдокея", "Фадеѣва", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=6, age=46, source_number=339),
+                    member(8, person("Тимофей", status=PEASANT_SON), CensusRole.SON, ref_member=6, age=26, source_number=347),
+                    member(9, person("Праскевія", "Григорева", status=PEASANT_SPOUSE), CensusRole.WIFE, ref_member=8, age=26, source_number=340),
+                    member(10, person("Евдокея", status=PEASANT_DAUGHTER), CensusRole.DAUGHTER, ref_member=8, age=10, source_number=341)),
           ),
     defaults=RecordDefaults(residence="Дмитриевы Горы"),
     **CONFESSION_LIST,

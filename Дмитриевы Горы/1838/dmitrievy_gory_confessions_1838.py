@@ -52,46 +52,46 @@ census = census_records(
                     # ai: «Вдова Ѳеодора Антонова, 79, была». Род. ок. 1759: сказка 1782 г. даёт ей 22 (ок.
                     # ai: 1760), сказка 1834 г. — 68 (ок. 1766); ИР ближе к первой
                     member(100, person("Ѳеодора", "Антонова"), CensusRole.HEAD, age=79,
-                           marital_status=WIDOW),
+                           marital_status=WIDOW, source_number=100),
                     # ai: «дѣти ея: Антонъ, Ѳока» под одной скобкой «Ѳедоровы»
-                    member(88, person("Антонъ", "Ѳедоровъ"), CensusRole.SON, ref_member=100, age=43),
-                    member(89, person("Ѳока", "Ѳедоровъ"), CensusRole.SON, ref_member=100, age=36),
+                    member(88, person("Антонъ", "Ѳедоровъ"), CensusRole.SON, ref_member=100, age=43, source_number=88),
+                    member(89, person("Ѳока", "Ѳедоровъ"), CensusRole.SON, ref_member=100, age=36, source_number=89),
                     # ai: «Васильева» — отчество, фамилии нет (подтверждено владельцем 12.10.2026); как в РС-9
                     # ai: 1850 г., «Елена Васильева, 54»
-                    member(101, person("Елена", "Васильева"), CensusRole.WIFE, ref_member=88, age=43),
+                    member(101, person("Елена", "Васильева"), CensusRole.WIFE, ref_member=88, age=43, source_number=101),
                     # ai: Будущий рекрутъ 1840 г.; уже женат (чл. 103). Венчанія в корпусе нет, а 1837 г.
                     # ai: прочитан целиком ⇒ венчались, вероятно, в начале 1838 г., которого ф. 556 не держит
-                    member(90, person("Іосифъ"), CensusRole.SON, ref_member=88, age=19),
-                    member(91, person("Петръ"), CensusRole.SON, ref_member=88, age=17),
-                    member(102, person("Параскева"), CensusRole.DAUGHTER, ref_member=88, age=14),
-                    member(92, person("Андрей"), CensusRole.SON, ref_member=88, age=11),
-                    member(93, person("Максимъ"), CensusRole.SON, ref_member=88, age=9),
+                    member(90, person("Іосифъ"), CensusRole.SON, ref_member=88, age=19, source_number=90),
+                    member(91, person("Петръ"), CensusRole.SON, ref_member=88, age=17, source_number=91),
+                    member(102, person("Параскева"), CensusRole.DAUGHTER, ref_member=88, age=14, source_number=102),
+                    member(92, person("Андрей"), CensusRole.SON, ref_member=88, age=11, source_number=92),
+                    member(93, person("Максимъ"), CensusRole.SON, ref_member=88, age=9, source_number=93),
                     # ai: 🆕 **ЖЕНА ОСИПА АНТОНОВА — ИМЯ ВПЕРВЫЕ.** «Іосифова жена Ирина Ѳедорова, 18» ⇒ род.
                     # ai: ок. 1820. Почти наверняка мать Макара Осипова (ИР 1855, двор 21, 15 л.)
-                    member(103, person("Ирина", "Ѳедорова"), CensusRole.WIFE, ref_member=90, age=18),
+                    member(103, person("Ирина", "Ѳедорова"), CensusRole.WIFE, ref_member=90, age=18, source_number=103),
                     # ai: 🔴 Седьмое колено рода Кикеевых. «Ѳокина жена Марья Семенова, 34» ⇒ род. ок. 1804 — как
                     # ai: по РС-10 1858 г. (54) и ИР 1855 г. (51); РС-7 1816 г. давала ок. 1801
-                    member(104, person("Марья", "Семенова"), CensusRole.WIFE, ref_member=89, age=34),
-                    member(105, person("Ѳедосья"), CensusRole.DAUGHTER, ref_member=89, age=6),
+                    member(104, person("Марья", "Семенова"), CensusRole.WIFE, ref_member=89, age=34, source_number=104),
+                    member(105, person("Ѳедосья"), CensusRole.DAUGHTER, ref_member=89, age=6, source_number=105),
                     # ai: Павелъ Ѳокинъ, мужъ Акулины Порфирьевой (двор 53). Род. ок. 1835 — год, которого
                     # ai: ф. 556 в ЭЧЗ не держит (см. МК 1836). ⚠ Анны (род. 30.01.1837) при Ѳоке уже НЕТ, а в
                     # ai: ч. 3 1837 г. её нет тоже ⇒ умерла в начале 1838 г. Нет и Николая (род. 07.05.1834)
-                    member(94, person("Павелъ"), CensusRole.SON, ref_member=89, age=2)),
+                    member(94, person("Павелъ"), CensusRole.SON, ref_member=89, age=2, source_number=94)),
           # ai: --- Двор 20: Игнатій своим хозяйством ----------------------------
           household("20",
-                    member(95, person("Игнатій", "Ѳедоровъ"), CensusRole.HEAD, age=40),
+                    member(95, person("Игнатій", "Ѳедоровъ"), CensusRole.HEAD, age=40, source_number=95),
                     # ai: «38» (вычитка 13.10.2026). Первое чтение — «36», по «36» Ѳоки строкой выше; со
                     # ai: сказкой 1834 г. (33) расходится на +5, как у прочих
-                    member(106, person("Евдокія", "Иванова"), CensusRole.WIFE, ref_member=95, age=38),
-                    member(107, person("Офимья"), CensusRole.DAUGHTER, ref_member=95, age=18),
-                    member(108, person("Екатерина"), CensusRole.DAUGHTER, ref_member=95, age=11),
+                    member(106, person("Евдокія", "Иванова"), CensusRole.WIFE, ref_member=95, age=38, source_number=106),
+                    member(107, person("Офимья"), CensusRole.DAUGHTER, ref_member=95, age=18, source_number=107),
+                    member(108, person("Екатерина"), CensusRole.DAUGHTER, ref_member=95, age=11, source_number=108),
                     # ai: «9»: та же цифра, что «Максимъ 9» двора 19
-                    member(96, person("Флоръ"), CensusRole.SON, ref_member=95, age=9),
+                    member(96, person("Флоръ"), CensusRole.SON, ref_member=95, age=9, source_number=96),
                     # ai: род. 01.06.1833 (МК 1833 ч. 1 № 17)
-                    member(97, person("Ѳеодоръ"), CensusRole.SON, ref_member=95, age=4),
+                    member(97, person("Ѳеодоръ"), CensusRole.SON, ref_member=95, age=4, source_number=97),
                     # ai: Погребён 13.09.1842 шести лет «отъ поноса» (МК 1842 ч. 3 № 38) ⇒ род. ок. 1836;
                     # ai: метрики рождения в корпусе нет
-                    member(98, person("Степанъ"), CensusRole.SON, ref_member=95, age=2),
+                    member(98, person("Степанъ"), CensusRole.SON, ref_member=95, age=2, source_number=98),
                     # ai: 🆕 **«Слѣпая дѣвка Татіана Васильева, 48, была»** (чтение подтверждено владельцем
                     # ai: 12.10.2026; я было прочёл «Сѣнная»). Слепота объясняет, почему она в 48 лет не
                     # ai: замужем и живёт при родне. Родства с Игнатіемъ строка не называет, роль поэтому
@@ -100,59 +100,58 @@ census = census_records(
                     # ai: всем трём; «Васильева» — отчество. ⓘ Тем же словом начинается строка в дворе 14
                     # ai: («… дѣвка Офимья Исидорова, 38») — вероятно, тоже «слѣпая», не сверено
                     member(109, person("Татіана", "Васильева", comment="слепая"), CensusRole.LODGER, ref_member=95,
-                           age=48, marital_status=SINGLE_FEMALE)),
+                           age=48, marital_status=SINGLE_FEMALE, source_number=109)),
           ),
     *page("478об",
           # ai: --- Двор 53: Максимъ Ефремовъ — дед Акулины Порфирьевой -------------
           household("53",
                     # ai: Глава двора 21/21 РС-10 1858 г., «умеръ въ 1851»
-                    member(230, person("Максимъ", "Ефремовъ"), CensusRole.HEAD, age=60),
-                    member(242, person("Марья", "Филипова"), CensusRole.WIFE, ref_member=230, age=55),
+                    member(230, person("Максимъ", "Ефремовъ"), CensusRole.HEAD, age=60, source_number=230),
+                    member(242, person("Марья", "Филипова"), CensusRole.WIFE, ref_member=230, age=55, source_number=242),
                     # ai: «Перфилій Максимовъ, 45» РС-10 1858 г. — род. ок. 1811/1813, сходится
-                    member(231, person("Порфирій"), CensusRole.SON, ref_member=230, age=27),
-                    member(232, person("Тихонъ"), CensusRole.SON, ref_member=230, age=22),
-                    member(243, person("Офимья"), CensusRole.DAUGHTER, ref_member=230, age=18),
-                    member(244, person("Варвара"), CensusRole.DAUGHTER, ref_member=230, age=14),
+                    member(231, person("Порфирій"), CensusRole.SON, ref_member=230, age=27, source_number=231),
+                    member(232, person("Тихонъ"), CensusRole.SON, ref_member=230, age=22, source_number=232),
+                    member(243, person("Офимья"), CensusRole.DAUGHTER, ref_member=230, age=18, source_number=243),
+                    member(244, person("Варвара"), CensusRole.DAUGHTER, ref_member=230, age=14, source_number=244),
                     # ai: ⚠⚠ **«Порфирьева жена АНИСЬЯ Семенова, 27»** — написано ясно (6×), чтение подтверждено
                     # ai: владельцем 12.10.2026. РС-10 1858 г. читалась «Акилина Симеонова, 45»; перечитана
                     # ai: владельцем 13.10.2026 — там тоже «Анисья». ⇒ одна женщина, жена Порфирія с венчания
                     # ai: 1827 г. (№ 6), и вывод «дочь названа в честь матери» снят
-                    member(245, person("Анисья", "Семенова"), CensusRole.WIFE, ref_member=231, age=27),
+                    member(245, person("Анисья", "Семенова"), CensusRole.WIFE, ref_member=231, age=27, source_number=245),
                     # ai: 🔴 Акулина Порфирьева (вопрос 68): род. ок. 1836, как по РС-10 («21») и
                     # ai: погребению 1873 г. («36»). Метрики рождения в корпусе нет — 1835 и 1836 гг. ф. 556
-                    member(246, person("Акилина"), CensusRole.DAUGHTER, ref_member=231, age=2),
-                    member(247, person("Елена", "Павлова"), CensusRole.WIFE, ref_member=232, age=25),
+                    member(246, person("Акилина"), CensusRole.DAUGHTER, ref_member=231, age=2, source_number=246),
+                    member(247, person("Елена", "Павлова"), CensusRole.WIFE, ref_member=232, age=25, source_number=247),
                     # ai: «Послѣ бѣглаго … Марка Васильева жена Марина Максимова, 31». Слово про мужа первое
                     # ai: чтение дало как «жребіин[н]ика», неуверенно; вычитка 13.10.2026 записала
                     # ai: «крестьянина». Чья она дочь, строка не говорит (по отчеству — вероятно, главы
                     # ai: двора), роль поэтому нейтральная; мужа в дворе нет
                     member(248, person("Марина", "Максимова", comment="после беглого крестьянина Марка Васильева"), CensusRole.LODGER, ref_member=230,
-                           age=31, marital_status=MARRIED_FEMALE),
+                           age=31, marital_status=MARRIED_FEMALE, source_number=248),
                     # ai: «сынъ ея незаконнорожденный Платонъ, 6» — отчества нет и не выводится
-                    member(233, person("Платонъ"), CensusRole.SON, ref_member=248, age=6, comment="незаконнорожденный")),
+                    member(233, person("Платонъ"), CensusRole.SON, ref_member=248, age=6, comment="незаконнорожденный", source_number=233)),
           ),
     # ai: Двор 2 — дом Михаила Андреева, и в нём «солдатка Матрена Михайлова», 30: дочь хозяина (РС-7
     # ai: 1816 г. семья 7: «Матрена 8»), с 15.02.1826 жена Емельяна Ефремова, рекрута 1828 г.; мать Анны и
     # ai: Ксеніи Емельяновых. Записан 21.12.2026 после двора 53 (ключи союзов не сдвигаются). Скан 0908,
-    # ai: прочитан один раз при 2.5–5×, вычитки не было. Номера — сквозной счёт двора, не графы
+    # ai: вычитан владельцем 26.12.2026
     *page("474об",
           household("2",
-                    member(1, person("Михайло", "Андреевъ", comment="вдовъ; графа 7, м"), CensusRole.HEAD, age=58),
-                    member(2, person("Никифоръ"), CensusRole.SON, ref_member=1, age=36),
-                    member(3, person("Иванъ"), CensusRole.SON, ref_member=1, age=31),
-                    member(4, person("Иродіонъ"), CensusRole.SON, ref_member=1, age=19),
-                    member(5, person("Марѳа"), CensusRole.DAUGHTER, ref_member=1, age=17),
-                    member(6, person("Акилина", "Иродіонова"), CensusRole.WIFE, ref_member=2, age=36),
+                    member(1, person("Михайло", "Андреевъ", comment="вдовъ"), CensusRole.HEAD, age=58, source_number=7),
+                    member(2, person("Никифоръ"), CensusRole.SON, ref_member=1, age=36, source_number=8),
+                    member(3, person("Иванъ"), CensusRole.SON, ref_member=1, age=31, source_number=9),
+                    member(4, person("Иродіонъ"), CensusRole.SON, ref_member=1, age=19, source_number=10),
+                    member(5, person("Марѳа"), CensusRole.DAUGHTER, ref_member=1, age=17, source_number=7),
+                    member(6, person("Акилина", "Иродіонова"), CensusRole.WIFE, ref_member=2, age=36, source_number=8),
                     # ai: в РС-8 1834 г. Пелагея «году» ⇒ здесь ждали бы 4–5; «9» написано отчётливо
-                    member(7, person("Пелагія"), CensusRole.DAUGHTER, ref_member=2, age=9),
-                    member(8, person("Лукерья", "Ѳедотова"), CensusRole.WIFE, ref_member=3, age=33),
-                    member(9, person("Анна"), CensusRole.DAUGHTER, ref_member=3, age=3),
-                    member(10, person("Варвара"), CensusRole.DAUGHTER, ref_member=3, age=1),
+                    member(7, person("Пелагія"), CensusRole.DAUGHTER, ref_member=2, age=9, source_number=9),
+                    member(8, person("Лукерья", "Ѳедотова"), CensusRole.WIFE, ref_member=3, age=33, source_number=10),
+                    member(9, person("Анна"), CensusRole.DAUGHTER, ref_member=3, age=3, source_number=11),
+                    member(10, person("Варвара"), CensusRole.DAUGHTER, ref_member=3, age=1, source_number=12),
                     # ai: венчаны 31.01.1837 (1837 ч. 2 № 4: «Иродіонъ Михайловъ … съ дѣвкой Екатериной Ефимовой»)
-                    member(11, person("Екатерина", "Ефимова"), CensusRole.WIFE, ref_member=4, age=17),
-                    member(12, person("Матрена", "Михайлова", comment="«солдатка»; графа 14, ж"),
-                           CensusRole.DAUGHTER, ref_member=1, age=30),
-                    reviewed=False),
+                    member(11, person("Екатерина", "Еѳимова"), CensusRole.WIFE, ref_member=4, age=17, source_number=13),
+                    member(12, person("Матрена", "Михайлова", comment="«солдатка»"),
+                           CensusRole.DAUGHTER, ref_member=1, age=30, source_number=14)),
           ),
     record_day=28,
     record_month=Month.JUNE,

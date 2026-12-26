@@ -147,19 +147,6 @@ person("evdokija_georgievna_kekeva_1904",
        mention("r1:Дмитриевы Горы/590-12-198/1904/birth/f5/child", "evdokija_georgievna_kekeva"),
        mention("r1:Дмитриевы Горы/590-12-198/1905/death/f44/deceased", "evdokija_georgievna"))
 
-# ai: Сестра Михаила и Игнатия Феодоровичей: девицей крестила у обоих братьев семь раз за 1887–1894
-# ai: годы. По-видимому, она же 18.08.1896 (№ 8) вышла за Феодора Петровича Орехова (поручителями
-# ai: невесты были Николай и Михаил Феодоровичи Кекевы) и уже вдовой, «Ореховой», крестила у Михаила
-# ai: в 1906 году (женская № 11).
-person("marija_fedorovna_kekeva",
-       mention("r1:Дмитриевы Горы/590-12-196/1887/birth/f39/godmother", "marija_fedorovna"),
-       mention("r1:Дмитриевы Горы/590-12-196/1888/birth/m74/godmother", "marija_fedorovna_kekeva"),
-       mention("r1:Дмитриевы Горы/590-12-197/1891/birth/m14/godmother", "marija_fedorovna_kekeva"),
-       mention("r1:Дмитриевы Горы/590-12-197/1893/birth/f9/godmother", "marija_fedorovna_kekeva"),
-       mention("r1:Дмитриевы Горы/590-12-197/1893/birth/f10/godmother", "marija_fedorovna_kekeva"),
-       mention("r1:Дмитриевы Горы/590-12-197/1894/birth/m37/godmother", "marija_fedorovna_kekeva"),
-       mention("r1:Дмитриевы Горы/590-12-197/1894/birth/m52/godmother", "marija_fedorovna_kekeva"))
-
 # ai: Трижды крестил у брата Сильвестра: Стефана (1896, мужская № 74) и двойню Анну и Любовь (1899,
 # ai: женские № 50 и 51).
 person("petr_alekseevich_kekev_gp",
@@ -435,6 +422,7 @@ person("aleksej_fokich_kekev",
 # ai: Жена Алексея Фокича. В ревизии 1858 года (двор 41) ей 10 лет, при матери-солдатке и сестре
 # ai: Анне.
 person("ksenija_emeljanovna_kekeva",
+       mention("r1:Дмитриевы Горы/301-5-629/1850/household/44/member13", "ksenija_emeljanovna"),
        mention("r1:Дмитриевы Горы/301-5-784/1858/household/41/member14", "ksenija_emeljanovna"),
        mention("r1:Дмитриевы Горы/590-5-45/1872/birth/m1/mother", "ksenija_emeljanovna"),
        mention("r1:Дмитриевы Горы/590-12-195/1874/birth/f50/mother", "ksenija_emeljanovna"),

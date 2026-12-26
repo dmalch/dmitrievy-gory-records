@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "17c64465d79507122f0fdd27caa640afe49b86df"
-made_at = "2026-12-26T01:15:51+00:00"
-verso_tag = "v0.1.92"
-verso_commit = "5745c8ebf6d13842fc7a455558d7e0c288c800f0"
+source_commit = "d4aaa19e657411f031d2b92988c00675e2d33ec2"
+made_at = "2026-12-26T21:53:03+00:00"
+verso_tag = "v0.1.94"
+verso_commit = "2f317de3bf77761f0fd9cf4cfee4ef09e6dfaef0"
 dsl_files = 252
 files = [
   ".github/workflows/ci.yml",
@@ -340,7 +340,6 @@ files = [
   "Дмитриевы Горы/persons/shimarjanov.py",
   "Дмитриевы Горы/persons/usov.py",
   "Дмитриевы Горы/persons/zaharov.py",
-  "Дмитриевы Горы/persons/zalepin.py",
   "Дмитриевы Горы/persons/zaletin.py",
   "Дмитриевы Горы/persons/zemskij.py",
   "Дмитриевы Горы/persons/zemskov.py",
@@ -428,6 +427,7 @@ persons = [
   "anna_fedorovna_kekeva_1893",
   "anna_fokichna_1827",
   "anna_ignatievna_kekeva_1886",
+  "anna_iosifovna_1841",
   "anna_irodionovna_valeshina",
   "anna_iudichna_1807",
   "anna_ivanovna_kekeva_1903",
@@ -457,6 +457,7 @@ persons = [
   "darja_ivanovna_kekeva",
   "darja_romanovna_rybkina",
   "dmitrij_ignatievich_1817",
+  "dmitrij_iosifovich_1839",
   "dmitrij_maksimovich_kikeev",
   "dmitrij_savelevich_1755",
   "domnika_andreevna_kochetkova",
@@ -465,6 +466,7 @@ persons = [
   "efim_egorovich_kekev",
   "efim_fedorovich",
   "efim_ioannovich_kekev_1901",
+  "efim_timofeevich_1838",
   "efim_vasilevich_gorjachev",
   "efimija_haritonovna",
   "efimija_ignatievna_1820",
@@ -498,6 +500,7 @@ persons = [
   "ekaterina_spiridonovna",
   "ekaterina_vasilevna_1875",
   "ekaterina_vasilevna_zalepina",
+  "ekaterina_vasilevna_zaletina",
   "elena_andreevna_kekeva_1912",
   "elena_efimovna_kekeva",
   "elena_ignatievna_ivanova",
@@ -591,6 +594,7 @@ persons = [
   "georgij_fedorovich_kekev_1902",
   "georgij_ivanovich_kekev",
   "georgij_nikolaevich_miroshkin_1895",
+  "glikerija_fedotovna_1806",
   "grigorij_alekseevich_kekev",
   "grigorij_andreevich_kekev",
   "grigorij_andreevich_kekev_1884",
@@ -625,6 +629,7 @@ persons = [
   "irina_savvichna",
   "irina_vlasovna_1763",
   "irodion_filippovich_maslihin",
+  "irodion_mihajlovich_1819",
   "iuda_rodionovich_1779",
   "iulitta_maksimovna_mersiteva",
   "iulitta_vasilevna_1830",
@@ -651,6 +656,7 @@ persons = [
   "ivan_ivanovich_kekev_1901",
   "ivan_ivanovich_kovjazin",
   "ivan_maksimovich_ipatkin_1897",
+  "ivan_mihajlovich_1805",
   "ivan_mihajlovich_eliskin",
   "ivan_mihajlovich_kekev",
   "ivan_petrovich_shikov_1898",
@@ -712,6 +718,7 @@ persons = [
   "marfa_maksimovna_gorbacheva",
   "marfa_maksimovna_kekeva",
   "marfa_matveevna_kekeva",
+  "marfa_mihajlovna_1821",
   "marija_alekseevna_ivanova_1915",
   "marija_alekseevna_proshina_1913",
   "marija_alekseevna_zaletina_1882",
@@ -751,6 +758,7 @@ persons = [
   "matrona_egorovna_kekeva_1889",
   "matrona_fedorovna",
   "matrona_ignatievna_1882",
+  "matrona_karpovna_1839",
   "matrona_mihajlovna_1808",
   "matrona_mihajlovna_kekeva_1899",
   "matrona_romanovna_kekeva",
@@ -763,6 +771,8 @@ persons = [
   "matvej_pavlovich_kekev_1883",
   "mavra_gavriilovna",
   "melanija_petrovna_1779",
+  "merkurij_savelevich_1805",
+  "mihail_andreevich_1781",
   "mihail_andreevich_kandrjushin",
   "mihail_fedorovich_kekev",
   "mihail_filippovich_gavrilov",
@@ -805,8 +815,10 @@ persons = [
   "nikolaj_ivanovich_dybkov",
   "nikolaj_jakovlevich_kekev",
   "nikolaj_maksimovich_miroshkin",
+  "nikolaj_merkurievich_1837",
   "nikolaj_nikolaevich_miroshkin_1896",
   "nikolaj_vasilevich_gorbachev",
+  "nikon_iosifovich_1850",
   "olga_nikiforovna",
   "onisim_stepanovich_1837",
   "onisim_varlaamovich",
@@ -829,6 +841,7 @@ persons = [
   "pelageja_andreevna_kekeva_1894",
   "pelageja_fedorovna_kekeva",
   "pelageja_jakovlevna",
+  "pelageja_nikiforovna_1833",
   "pelageja_nikolaevna_miroshkina_1893",
   "petr_alekseevich_kekev_1885",
   "petr_alekseevich_kekev_gp",
@@ -856,6 +869,7 @@ persons = [
   "praskovja_nikolaevna_kekeva_1888",
   "praskovja_nikolaevna_miroshkina_1891",
   "praskovja_pavlovna_zemskova",
+  "praskovja_vasilevna_1815",
   "prokopij_fotievich_1806",
   "prokopij_timofeevich_gulenkin",
   "rodion_kondratevich_1749",
